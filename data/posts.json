@@ -1,5 +1,302 @@
 [
   {
+    "noticia_id": "br-20261204-faccoes-amazonia",
+    "pais": "BR",
+    "titulo": "Facções já estão em 423 cidades da Amazônia Legal, mais da metade, e o número dobrou desde 2023",
+    "legenda_ig": "🌳 Na Amazônia, mais da metade das cidades já tem facção.\n\n📍 423 dos 773 municípios da Amazônia Legal (54,7%) têm presença de facções\n📈 Em 2023 eram 178: mais que o dobro em três anos\n👥 Cerca de 25 milhões de pessoas vivem nessas cidades, 86% da região\n🗺️ No Acre, as 22 cidades estão na lista\n🕊️ Índice Global da Paz 2026: Nova Zelândia 2º, Portugal 7º… Brasil 124º\n\n📌 Fonte: Fórum Brasileiro de Segurança Pública, via Correio Braziliense (04/12/2026)\n\nOnde você se sentiria mais seguro?\n\n💬 Comente QUERO O GUIA que eu te mando o link no direct\n🔗 Ou acesse o link na bio\n\nSiga @nivelmais_curioso para mais conteúdo sobre morar fora pelo caminho legal.\n\n#amazonia #seguranca #morarfora #portugal #chegadebrasil",
+    "post_x": "🌳 Na Amazônia, mais da metade das cidades já tem facção.\n\nEram 178 em 2023. Hoje são 423 de 773. No Acre, todas as 22.\n\nOnde você se sentiria mais seguro?\n\nSiga para mais 👇",
+    "nota": "Fonte: Correio Braziliense (FBSP, Cartografias da Violência na Amazônia 2026), 04/12/2026; Índice Global da Paz 2026",
+    "fonte": "Correio Braziliense",
+    "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7548867-faccoes-criminosas-ja-atuam-em-55-dos-municipios-da-amazonia-legal.html",
+    "criada": "2026-12-05T09:01:00Z",
+    "visual": {
+      "capa": {
+        "realce": "mais da metade",
+        "rotulo": "AMAZÔNIA · SEGURANÇA",
+        "selo": "423 de 773 cidades em 2026",
+        "titulo": "Na Amazônia, mais da metade das cidades tem facção"
+      },
+      "cenas": [
+        {
+          "frase": "Na Amazônia, mais da metade das",
+          "numero": "54,7%",
+          "realce": "Mais da metade",
+          "rotulo": "AMAZÔNIA · SEGURANÇA",
+          "sub": "das cidades da Amazônia Legal",
+          "tipo": "capa",
+          "titulo": "Mais da metade das cidades tem facção"
+        },
+        {
+          "frase": "E o que assusta é a",
+          "rotulo": "O DETALHE",
+          "sub": "Amazônia Legal, 2023 a 2026",
+          "tipo": "texto",
+          "titulo": "O que assusta é a velocidade"
+        },
+        {
+          "barras": [
+            {
+              "nome": "2023",
+              "texto": "178",
+              "valor": 178
+            },
+            {
+              "nome": "2026",
+              "texto": "423",
+              "valor": 423
+            }
+          ],
+          "frase": "Em 2023, eram cento e setenta",
+          "rotulo": "CIDADES COM FACÇÕES",
+          "sub": "Municípios da Amazônia Legal",
+          "tipo": "barras",
+          "titulo": "De 178 para 423"
+        },
+        {
+          "frase": "Mais que o dobro em três",
+          "numero": "2,4x",
+          "rotulo": "EM TRÊS ANOS",
+          "sub": "de 2023 a 2026",
+          "tipo": "numero",
+          "titulo": "Mais que o dobro"
+        },
+        {
+          "frase": "A grande maioria dos moradores da",
+          "numero": "86%",
+          "rotulo": "QUEM VIVE LÁ",
+          "sub": "da população da região",
+          "tipo": "numero",
+          "titulo": "Moradores nessas cidades"
+        },
+        {
+          "frase": "No Acre, nenhuma cidade ficou de",
+          "numero": "22 de 22",
+          "rotulo": "ACRE",
+          "sub": "municípios com facções",
+          "tipo": "numero",
+          "titulo": "Nenhuma cidade de fora"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Portugal",
+              "texto": "7º",
+              "valor": 7
+            },
+            {
+              "nome": "Brasil",
+              "texto": "124º",
+              "valor": 124
+            }
+          ],
+          "frase": "Enquanto isso, Portugal aparece entre os",
+          "rotulo": "ÍNDICE GLOBAL DA PAZ",
+          "sub": "Quanto menor, mais pacífico",
+          "tipo": "barras",
+          "titulo": "Enquanto isso, lá fora"
+        },
+        {
+          "frase": "Onde você se sentiria mais seguro?",
+          "rotulo": "A PERGUNTA",
+          "sub": "Brasil, 2026",
+          "tipo": "texto",
+          "titulo": "Onde você se sentiria mais seguro?"
+        },
+        {
+          "frase": "Comente quero o guia",
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Brasil com 11 países",
+          "tipo": "cta",
+          "titulo": "Onde você se sentiria mais seguro?"
+        }
+      ],
+      "ig": [
+        {
+          "numero": "54,7%",
+          "realce": "mais da metade",
+          "rotulo": "AMAZÔNIA · SEGURANÇA",
+          "sub": "423 dos 773 municípios da Amazônia Legal em 2026",
+          "tipo": "capa",
+          "titulo": "Na Amazônia, mais da metade das cidades já tem facção"
+        },
+        {
+          "barras": [
+            {
+              "nome": "2023",
+              "texto": "178",
+              "valor": 178
+            },
+            {
+              "nome": "2024",
+              "texto": "260",
+              "valor": 260
+            },
+            {
+              "nome": "2025",
+              "texto": "343",
+              "valor": 343
+            },
+            {
+              "nome": "2026",
+              "texto": "423",
+              "valor": 423
+            }
+          ],
+          "fonte": "Fonte: FBSP via Correio Braziliense (04/12/2026)",
+          "rotulo": "CIDADES COM FACÇÕES",
+          "sub": "Municípios da Amazônia Legal com presença de facções",
+          "tipo": "barras",
+          "titulo": "Mais que o dobro em três anos"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "pessoas nessas cidades",
+              "valor": "25 mi"
+            },
+            {
+              "legenda": "da população da região",
+              "valor": "86%"
+            },
+            {
+              "legenda": "mortes violentas em 2025",
+              "valor": "7.358"
+            }
+          ],
+          "fonte": "Fonte: FBSP via Correio Braziliense (04/12/2026)",
+          "rotulo": "QUEM VIVE NESSAS CIDADES",
+          "sub": "Moradores dos municípios com presença de facções",
+          "tipo": "cartoes",
+          "titulo": "25 milhões de pessoas"
+        },
+        {
+          "fonte": "Fonte: FBSP via Correio Braziliense (04/12/2026)",
+          "itens": [
+            {
+              "s": "100% dos municípios do estado",
+              "t": "Acre: 22 de 22"
+            },
+            {
+              "s": "93,3% dos municípios",
+              "t": "Roraima: 14 de 15"
+            },
+            {
+              "s": "74,3% dos municípios",
+              "t": "Pará: 107 de 144"
+            },
+            {
+              "s": "71,8% dos municípios",
+              "t": "Mato Grosso: 102 de 142"
+            }
+          ],
+          "rotulo": "ESTADO POR ESTADO",
+          "sub": "Municípios com facções em cada estado",
+          "tipo": "lista",
+          "titulo": "Onde a presença é maior"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Nova Zelândia",
+              "texto": "2º",
+              "valor": 2
+            },
+            {
+              "nome": "Portugal",
+              "texto": "7º",
+              "valor": 7
+            },
+            {
+              "nome": "Brasil",
+              "texto": "124º",
+              "valor": 124
+            }
+          ],
+          "fonte": "Fonte: Índice Global da Paz 2026",
+          "rotulo": "ÍNDICE GLOBAL DA PAZ 2026",
+          "sub": "Posição entre 163 países. Quanto menor, mais pacífico.",
+          "tipo": "barras",
+          "titulo": "Enquanto isso, lá fora"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Brasil com 11 países",
+          "tipo": "cta",
+          "titulo": "Onde você se sentiria mais seguro?"
+        }
+      ],
+      "x": [
+        {
+          "numero": "54,7%",
+          "realce": "mais da metade",
+          "rotulo": "AMAZÔNIA · SEGURANÇA",
+          "sub": "423 dos 773 municípios da Amazônia Legal em 2026",
+          "tipo": "capa",
+          "titulo": "Na Amazônia, mais da metade das cidades já tem facção"
+        },
+        {
+          "barras": [
+            {
+              "nome": "2023",
+              "texto": "178",
+              "valor": 178
+            },
+            {
+              "nome": "2024",
+              "texto": "260",
+              "valor": 260
+            },
+            {
+              "nome": "2025",
+              "texto": "343",
+              "valor": 343
+            },
+            {
+              "nome": "2026",
+              "texto": "423",
+              "valor": 423
+            }
+          ],
+          "fonte": "Fonte: FBSP via Correio Braziliense (04/12/2026)",
+          "rotulo": "CIDADES COM FACÇÕES",
+          "sub": "Municípios da Amazônia Legal com presença de facções",
+          "tipo": "barras",
+          "titulo": "Mais que o dobro em três anos"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Nova Zelândia",
+              "texto": "2º",
+              "valor": 2
+            },
+            {
+              "nome": "Portugal",
+              "texto": "7º",
+              "valor": 7
+            },
+            {
+              "nome": "Brasil",
+              "texto": "124º",
+              "valor": 124
+            }
+          ],
+          "fonte": "Fonte: Índice Global da Paz 2026",
+          "rotulo": "ÍNDICE GLOBAL DA PAZ 2026",
+          "sub": "Posição entre 163 países. Quanto menor, mais pacífico.",
+          "tipo": "barras",
+          "titulo": "Enquanto isso, lá fora"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Brasil com 11 países",
+          "tipo": "cta",
+          "titulo": "Onde você se sentiria mais seguro?"
+        }
+      ]
+    }
+  },
+  {
     "noticia_id": "ae-20261112-contratacoes-16",
     "pais": "AE",
     "titulo": "Emirados: contratações sobem 16% em seis meses, e vagas de até AED 10 mil por mês lideram",
