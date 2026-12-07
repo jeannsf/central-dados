@@ -1,5 +1,257 @@
 [
   {
+    "noticia_id": "us-20261031-visabulletin",
+    "pais": "US",
+    "titulo": "EUA: fila de quem tem diploma anda 3 meses, e lá a faculdade rende cerca de R$ 10 mil por semana",
+    "legenda_ig": "🇺🇸 Nos Estados Unidos, a fila de quem tem diploma andou em novembro.\n\n📅 Para brasileiros, a espera encurtou 3 meses de uma vez\n🎓 Salário típico de quem tem faculdade nos EUA: US$ 1.752 por semana\n💵 Com o dólar a R$ 5,71: cerca de R$ 10 mil por semana (valor bruto)\n🇧🇷 No Brasil, quem tem diploma ganha em média R$ 6.947 por mês\n\n📌 Fonte: National Law Review (24/10/2026), BLS (3º tri/2026) e IBGE (2025)\n\nVocê trocaria uma semana lá por um mês aqui?\n\n💬 Comente QUERO O GUIA que eu te mando o link no direct\n🔗 Ou acesse o link na bio\n\nSiga @nivelmais_curioso para mais conteúdo sobre morar fora pelo caminho legal.\n\n#estadosunidos #trabalharnoseua #diploma #morarfora #chegadebrasil",
+    "post_x": "🇺🇸 Nos EUA, a fila de quem tem diploma andou em novembro.\n\nLá, quem tem faculdade ganha cerca de R$ 10 mil por semana (BLS). Aqui, R$ 6.947 por mês (IBGE).\n\nVocê trocaria uma semana lá por um mês aqui?\n\nSiga para mais 👇",
+    "nota": "Fonte: National Law Review, 24/10/2026; salário: BLS, mediana semanal de quem tem faculdade ou mais, 3º tri/2026 (US$ 1.752); Brasil: IBGE, rendimento médio de quem tem superior completo, 2025 (R$ 6.947); dólar R$ 5,7081 (fechamento de 04/12/2026). Valores brutos; mediana (EUA) x média (Brasil).",
+    "fonte": "National Law Review",
+    "url": "https://natlawreview.com/article/november-2026-visa-bulletin-final-action-dates-advance-filing-dates-hold",
+    "criada": "2026-12-07T09:01:00Z",
+    "visual": {
+      "capa": {
+        "realce": "quem tem diploma",
+        "rotulo": "EUA · TRABALHO",
+        "selo": "Diploma lá: ≈ R$ 10 mil por semana",
+        "titulo": "Nos EUA, a fila de quem tem diploma andou em novembro"
+      },
+      "cenas": [
+        {
+          "frase": "Nos Estados Unidos, a fila de quem",
+          "numero": "EUA",
+          "realce": "tem diploma",
+          "rotulo": "EUA · TRABALHO",
+          "sub": "novembro de 2026",
+          "tipo": "capa",
+          "titulo": "A fila de quem tem diploma andou"
+        },
+        {
+          "frase": "E isso interessa a quem estudou",
+          "rotulo": "PARA QUEM É",
+          "sub": "Diploma no bolso, salário baixo",
+          "tipo": "texto",
+          "titulo": "Para quem estudou e ganha pouco"
+        },
+        {
+          "frase": "Para quem é do Brasil, a",
+          "rotulo": "BRASILEIROS",
+          "sub": "Boletim de novembro",
+          "tipo": "texto",
+          "titulo": "Espera mais curta"
+        },
+        {
+          "frase": "E vale a pena olhar o",
+          "rotulo": "O SALÁRIO",
+          "sub": "Quem tem faculdade",
+          "tipo": "texto",
+          "titulo": "Agora olha o salário"
+        },
+        {
+          "frase": "Lá, quem tem faculdade ganha perto",
+          "numero": "≈ R$ 10 mil",
+          "rotulo": "EUA · POR SEMANA",
+          "sub": "Salário típico semanal (BLS)",
+          "tipo": "numero",
+          "titulo": "Quem tem faculdade"
+        },
+        {
+          "frase": "Aqui, quem tem diploma ganha cerca",
+          "numero": "R$ 6.947",
+          "rotulo": "BRASIL · POR MÊS",
+          "sub": "Média mensal (IBGE)",
+          "tipo": "numero",
+          "titulo": "Quem tem diploma"
+        },
+        {
+          "barras": [
+            {
+              "nome": "EUA (1 semana)",
+              "texto": "≈ R$ 10 mil",
+              "valor": 10000
+            },
+            {
+              "nome": "Brasil (1 mês)",
+              "texto": "R$ 6.947",
+              "valor": 6947
+            }
+          ],
+          "frase": "É o mesmo diploma, em outra",
+          "rotulo": "UMA SEMANA X UM MÊS",
+          "sub": "Valores brutos",
+          "tipo": "barras",
+          "titulo": "Mesmo diploma, outra moeda"
+        },
+        {
+          "frase": "Você trocaria uma semana lá por",
+          "rotulo": "A PERGUNTA",
+          "sub": "EUA x Brasil",
+          "tipo": "texto",
+          "titulo": "Você trocaria uma semana lá por um mês aqui?"
+        },
+        {
+          "frase": "Comente quero o guia",
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare os EUA com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você trocaria uma semana lá por um mês aqui?"
+        }
+      ],
+      "ig": [
+        {
+          "numero": "3 meses",
+          "realce": "quem tem diploma",
+          "rotulo": "EUA · TRABALHO",
+          "sub": "Quanto a espera dos brasileiros encurtou de uma vez",
+          "tipo": "capa",
+          "titulo": "Nos EUA, a fila de quem tem diploma andou em novembro"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "avanço para quem tem diploma",
+              "valor": "3 meses"
+            },
+            {
+              "legenda": "avanço para outros trabalhadores",
+              "valor": "1 mês"
+            },
+            {
+              "legenda": "mês da mudança",
+              "valor": "nov/2026"
+            }
+          ],
+          "fonte": "Fonte: National Law Review (24/10/2026)",
+          "rotulo": "A FILA ANDOU",
+          "sub": "Boletim de novembro de 2026 dos EUA",
+          "tipo": "cartoes",
+          "titulo": "Espera mais curta para brasileiros"
+        },
+        {
+          "barras": [
+            {
+              "nome": "EUA (1 semana)",
+              "texto": "≈ R$ 10 mil",
+              "valor": 10000
+            },
+            {
+              "nome": "Brasil (1 mês)",
+              "texto": "R$ 6.947",
+              "valor": 6947
+            }
+          ],
+          "fonte": "Fontes: BLS, IBGE e câmbio de 04/12/2026",
+          "rotulo": "SALÁRIO DE QUEM TEM DIPLOMA",
+          "sub": "EUA: salário típico semanal (BLS). Brasil: média mensal (IBGE). Dólar a R$ 5,71",
+          "tipo": "barras",
+          "titulo": "Uma semana lá x um mês aqui"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Faculdade ou mais",
+              "texto": "US$ 1.752",
+              "valor": 1752
+            },
+            {
+              "nome": "Só ensino médio",
+              "texto": "US$ 993",
+              "valor": 993
+            }
+          ],
+          "fonte": "Fonte: BLS (3º tri/2026)",
+          "rotulo": "EUA · SALÁRIO POR SEMANA",
+          "sub": "Mediana semanal, tempo integral, 25 anos ou mais (3º tri/2026)",
+          "tipo": "barras",
+          "titulo": "Lá, o diploma pesa no salário"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "diploma nos EUA, por mês",
+              "valor": "≈ R$ 43 mil"
+            },
+            {
+              "legenda": "diploma no Brasil, por mês",
+              "valor": "R$ 6.947"
+            },
+            {
+              "legenda": "a diferença",
+              "valor": "≈ 6x"
+            }
+          ],
+          "fonte": "Fontes: BLS, IBGE e câmbio de 04/12/2026",
+          "rotulo": "EM REAIS, POR MÊS",
+          "sub": "Valores brutos; dólar a R$ 5,71 (04/12/2026)",
+          "tipo": "cartoes",
+          "titulo": "Quanto isso dá no mês"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare os EUA com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você trocaria uma semana lá por um mês aqui?"
+        }
+      ],
+      "x": [
+        {
+          "numero": "3 meses",
+          "realce": "quem tem diploma",
+          "rotulo": "EUA · TRABALHO",
+          "sub": "Quanto a espera dos brasileiros encurtou",
+          "tipo": "capa",
+          "titulo": "Nos EUA, a fila de quem tem diploma andou em novembro"
+        },
+        {
+          "barras": [
+            {
+              "nome": "EUA (1 semana)",
+              "texto": "≈ R$ 10 mil",
+              "valor": 10000
+            },
+            {
+              "nome": "Brasil (1 mês)",
+              "texto": "R$ 6.947",
+              "valor": 6947
+            }
+          ],
+          "fonte": "Fontes: BLS, IBGE e câmbio de 04/12/2026",
+          "rotulo": "SALÁRIO DE QUEM TEM DIPLOMA",
+          "sub": "EUA: salário típico semanal (BLS). Brasil: média mensal (IBGE)",
+          "tipo": "barras",
+          "titulo": "Uma semana lá x um mês aqui"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "diploma nos EUA, por mês",
+              "valor": "≈ R$ 43 mil"
+            },
+            {
+              "legenda": "diploma no Brasil, por mês",
+              "valor": "R$ 6.947"
+            },
+            {
+              "legenda": "a diferença",
+              "valor": "≈ 6x"
+            }
+          ],
+          "fonte": "Fontes: BLS, IBGE e câmbio de 04/12/2026",
+          "rotulo": "EM REAIS, POR MÊS",
+          "sub": "Valores brutos; dólar a R$ 5,71 (04/12/2026)",
+          "tipo": "cartoes",
+          "titulo": "Quanto isso dá no mês"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare os EUA com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você trocaria uma semana lá por um mês aqui?"
+        }
+      ]
+    }
+  },
+  {
     "noticia_id": "br-20261204-faccoes-amazonia",
     "pais": "BR",
     "titulo": "Facções já estão em 423 cidades da Amazônia Legal, mais da metade, e o número dobrou desde 2023",
