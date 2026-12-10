@@ -1,5 +1,265 @@
 [
   {
+    "noticia_id": "br-20261209-endividamento-818",
+    "pais": "BR",
+    "titulo": "No Brasil, 8 em cada 10 famílias estão devendo; rotativo cobra 446% ao ano, e em Portugal o teto é 18,5%",
+    "legenda_ig": "💳 No Brasil, oito em cada dez famílias estão devendo.\n\n📊 81,8% das famílias endividadas em novembro de 2026\n💳 O cartão de crédito aparece em 85,7% dessas dívidas\n💸 Em média, 29,4% da renda vai para pagar dívida\n🔥 Juros do rotativo no Brasil: 446% ao ano\n🇵🇹 Em Portugal, o teto de juros do cartão é de 18,5% ao ano\n\n📌 Fonte: CNC (Peic, 09/12/2026), Banco Central (via SBT News, 27/11/2026) e Banco de Portugal\n\nVocê sabia dessa diferença?\n\n💬 Comente QUERO O GUIA que eu te mando o link no direct\n🔗 Ou acesse o link na bio\n\nSiga @nivelmais_curioso para mais conteúdo sobre morar fora pelo caminho legal.\n\n#dividas #cartaodecredito #portugal #morarfora #chegadebrasil",
+    "post_x": "💳 No Brasil, 8 em cada 10 famílias estão devendo. E o cartão está em 85,7% dessas dívidas.\n\nRotativo aqui: 446% ao ano. Em Portugal, o teto do cartão é 18,5% ao ano.\n\nVocê sabia dessa diferença?\n\nSiga para mais 👇",
+    "nota": "Fonte: CNC (Peic), 09/12/2026; juros do rotativo: Banco Central via SBT News, 27/11/2026; teto do cartão em Portugal: Banco de Portugal (TAEG máxima do 4º tri/2026, via Doutor Finanças). Compara a média brasileira com o teto legal português.",
+    "fonte": "Portal do Comércio (CNC)",
+    "url": "https://portaldocomercio.org.br/acoes-institucionais/cnc-endividamento-volta-a-subir-e-atinge-818-dos-brasileiros-em-novembro/",
+    "criada": "2026-12-10T12:00:00Z",
+    "visual": {
+      "capa": {
+        "realce": "8 em cada 10",
+        "rotulo": "BRASIL · DÍVIDAS",
+        "selo": "Cartão: 85,7% das dívidas",
+        "titulo": "No Brasil, 8 em cada 10 famílias estão devendo"
+      },
+      "cenas": [
+        {
+          "frase": "No Brasil, oito em cada dez",
+          "numero": "81,8%",
+          "realce": "8 em cada 10",
+          "rotulo": "BRASIL · DÍVIDAS",
+          "sub": "novembro de 2026",
+          "tipo": "capa",
+          "titulo": "8 em cada 10 famílias devendo"
+        },
+        {
+          "frase": "E o cartão de crédito está",
+          "numero": "85,7%",
+          "rotulo": "O VILÃO",
+          "sub": "das famílias endividadas",
+          "tipo": "numero",
+          "titulo": "Dívidas no cartão"
+        },
+        {
+          "frase": "Quem cai no rotativo paga mais",
+          "numero": "446%",
+          "rotulo": "ROTATIVO",
+          "sub": "média no Brasil (BC)",
+          "tipo": "numero",
+          "titulo": "Juros ao ano"
+        },
+        {
+          "frase": "É uma das taxas mais altas",
+          "rotulo": "NO BOLSO",
+          "sub": "do crédito no Brasil",
+          "tipo": "texto",
+          "titulo": "Uma das taxas mais altas"
+        },
+        {
+          "frase": "Em Portugal, o juro do cartão",
+          "numero": "18,5%",
+          "rotulo": "PORTUGAL",
+          "sub": "ao ano, fixado pelo Banco de Portugal",
+          "tipo": "numero",
+          "titulo": "Teto de juros do cartão"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Brasil",
+              "texto": "446%",
+              "valor": 446
+            },
+            {
+              "nome": "Portugal",
+              "texto": "18,5%",
+              "valor": 18.5
+            }
+          ],
+          "frase": "E esse teto fica muito abaixo",
+          "rotulo": "BRASIL X PORTUGAL",
+          "sub": "Média aqui x teto lá",
+          "tipo": "barras",
+          "titulo": "Juro do cartão ao ano"
+        },
+        {
+          "frase": "Você sabia dessa diferença?",
+          "rotulo": "A PERGUNTA",
+          "sub": "Brasil x Portugal",
+          "tipo": "texto",
+          "titulo": "Você sabia dessa diferença?"
+        },
+        {
+          "frase": "Comente quero o guia",
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Brasil com 11 países",
+          "tipo": "cta",
+          "titulo": "Você sabia dessa diferença?"
+        }
+      ],
+      "ig": [
+        {
+          "numero": "81,8%",
+          "realce": "8 em cada 10",
+          "rotulo": "BRASIL · DÍVIDAS",
+          "sub": "Famílias endividadas em novembro de 2026 (CNC)",
+          "tipo": "capa",
+          "titulo": "No Brasil, 8 em cada 10 famílias estão devendo"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "famílias endividadas",
+              "valor": "81,8%"
+            },
+            {
+              "legenda": "da renda vai para dívidas",
+              "valor": "29,4%"
+            },
+            {
+              "legenda": "dizem que não conseguem pagar",
+              "valor": "12%"
+            }
+          ],
+          "fonte": "Fonte: CNC (Peic, 09/12/2026)",
+          "rotulo": "OS NÚMEROS DE NOVEMBRO",
+          "sub": "Pesquisa Peic, da CNC, divulgada em 09/12/2026",
+          "tipo": "cartoes",
+          "titulo": "Quase todo mundo no vermelho"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Cartão de crédito",
+              "texto": "85,7%",
+              "valor": 85.7
+            },
+            {
+              "nome": "Carnês",
+              "texto": "16,1%",
+              "valor": 16.1
+            },
+            {
+              "nome": "Crédito pessoal",
+              "texto": "13,1%",
+              "valor": 13.1
+            },
+            {
+              "nome": "Financiamento de casa",
+              "texto": "9,8%",
+              "valor": 9.8
+            }
+          ],
+          "fonte": "Fonte: CNC (Peic, 09/12/2026)",
+          "rotulo": "ONDE ESTÁ A DÍVIDA",
+          "sub": "% das famílias endividadas com cada tipo de dívida",
+          "tipo": "barras",
+          "titulo": "O cartão lidera com folga"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Brasil (rotativo)",
+              "texto": "446% ao ano",
+              "valor": 446
+            },
+            {
+              "nome": "Portugal (teto)",
+              "texto": "18,5% ao ano",
+              "valor": 18.5
+            }
+          ],
+          "fonte": "Fontes: Banco Central (via SBT News, 27/11/2026) e Banco de Portugal",
+          "rotulo": "JURO DO CARTÃO",
+          "sub": "Brasil: média do rotativo (BC). Portugal: teto legal do cartão (4º tri/2026)",
+          "tipo": "barras",
+          "titulo": "Brasil x Portugal"
+        },
+        {
+          "fonte": "Fontes: CNC e Banco Central",
+          "itens": [
+            {
+              "s": "das famílias endividadas; 17,6% não conseguem pagar",
+              "t": "Até 3 salários mínimos: 85%"
+            },
+            {
+              "s": "Mesmo quem ganha mais está no vermelho",
+              "t": "Acima de 10 salários: 71,6%"
+            },
+            {
+              "s": "tem dívidas comprometidas por mais de um ano (32,7%)",
+              "t": "1 em cada 3 famílias"
+            },
+            {
+              "s": "Inadimplência no rotativo do cartão em outubro (BC)",
+              "t": "Rotativo: 65,9% em atraso"
+            }
+          ],
+          "rotulo": "QUEM MAIS SOFRE",
+          "sub": "Pesquisa Peic (CNC) e dados do Banco Central",
+          "tipo": "lista",
+          "titulo": "A dívida pesa mais em quem ganha menos"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Brasil com 11 países",
+          "tipo": "cta",
+          "titulo": "Você sabia dessa diferença?"
+        }
+      ],
+      "x": [
+        {
+          "numero": "81,8%",
+          "realce": "8 em cada 10",
+          "rotulo": "BRASIL · DÍVIDAS",
+          "sub": "Famílias endividadas em novembro de 2026 (CNC)",
+          "tipo": "capa",
+          "titulo": "No Brasil, 8 em cada 10 famílias estão devendo"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "famílias endividadas",
+              "valor": "81,8%"
+            },
+            {
+              "legenda": "devem no cartão",
+              "valor": "85,7%"
+            },
+            {
+              "legenda": "da renda vai para dívidas",
+              "valor": "29,4%"
+            }
+          ],
+          "fonte": "Fonte: CNC (Peic, 09/12/2026)",
+          "rotulo": "OS NÚMEROS DE NOVEMBRO",
+          "sub": "Pesquisa Peic, da CNC, 09/12/2026",
+          "tipo": "cartoes",
+          "titulo": "Quase todo mundo no vermelho"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Brasil (rotativo)",
+              "texto": "446% ao ano",
+              "valor": 446
+            },
+            {
+              "nome": "Portugal (teto)",
+              "texto": "18,5% ao ano",
+              "valor": 18.5
+            }
+          ],
+          "fonte": "Fontes: Banco Central (via SBT News) e Banco de Portugal",
+          "rotulo": "JURO DO CARTÃO",
+          "sub": "Brasil: média do rotativo (BC). Portugal: teto legal (4º tri/2026)",
+          "tipo": "barras",
+          "titulo": "Brasil x Portugal"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Brasil com 11 países",
+          "tipo": "cta",
+          "titulo": "Você sabia dessa diferença?"
+        }
+      ]
+    }
+  },
+  {
     "noticia_id": "us-20261031-visabulletin",
     "pais": "US",
     "titulo": "EUA: fila de quem tem diploma anda 3 meses, e lá a faculdade rende cerca de R$ 10 mil por semana",
