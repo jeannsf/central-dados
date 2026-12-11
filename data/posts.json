@@ -1,5 +1,776 @@
 [
   {
+    "noticia_id": "ae-20261201-dubai-485mi",
+    "pais": "AE",
+    "titulo": "Dubai ganha cerca de 800 moradores por dia e chega a 4,85 milhões de habitantes em 2026",
+    "legenda_ig": "🏙️ Em Dubai, chegam cerca de 800 novos moradores por dia.\n\n👥 4.847.096 moradores no fim de novembro de 2026\n📈 266.796 a mais desde o fim de 2025 (+5,8%)\n📅 Só em novembro: 22.522 novos residentes\n✈️ Em 2025, Dubai recebeu o recorde de 19,59 milhões de visitantes internacionais\n🇧🇷 Aqui, muita gente ainda só sonha com uma mudança assim\n\n📌 Fonte: Gulf News (Dubai Data and Statistics Establishment), 01/12/2026\n\nVocê moraria em Dubai?\n\n💬 Comente QUERO O GUIA que eu te mando o link no direct\n🔗 Ou acesse o link na bio\n\nSiga @nivelmais_curioso para mais conteúdo sobre morar fora pelo caminho legal.\n\n#dubai #emirados #morarfora #morarnoexterior #chegadebrasil",
+    "post_x": "🏙️ Em Dubai, chegam cerca de 800 novos moradores por dia.\n\nA cidade já tem 4,85 milhões de habitantes: 266.796 a mais só em 2026. E bateu recorde de turistas em 2025.\n\nVocê moraria em Dubai?\n\nSiga para mais 👇",
+    "nota": "Fonte: Gulf News (Dubai Data and Statistics Establishment), 01/12/2026. Média de ~800 por dia calculada: 266.796 novos moradores ÷ 334 dias (jan–nov/2026).",
+    "fonte": "Gulf News",
+    "url": "https://gulfnews.com/uae/dubai-population-nears-485-million-after-adding-nearly-267000-residents-in-2026-1.500767766",
+    "criada": "2026-12-11T05:27:00Z",
+    "visual": {
+      "capa": {
+        "realce": "800 moradores por dia",
+        "rotulo": "DUBAI · MORAR",
+        "selo": "266.796 novos moradores em 2026",
+        "titulo": "Dubai ganha cerca de 800 moradores por dia"
+      },
+      "cenas": [
+        {
+          "frase": "Em Dubai, chegam cerca de oitocentos",
+          "numero": "≈ 800",
+          "realce": "por dia",
+          "rotulo": "DUBAI · MORAR",
+          "sub": "em 2026",
+          "tipo": "capa",
+          "titulo": "Novos moradores por dia"
+        },
+        {
+          "frase": "E a maioria de quem mora",
+          "rotulo": "QUEM MORA LÁ",
+          "sub": "Entre 20 e 59 anos",
+          "tipo": "texto",
+          "titulo": "Maioria em idade de trabalhar"
+        },
+        {
+          "frase": "A cidade já passa de quatro",
+          "numero": "4,85 mi",
+          "rotulo": "POPULAÇÃO",
+          "sub": "Novembro de 2026",
+          "tipo": "numero",
+          "titulo": "Moradores em Dubai"
+        },
+        {
+          "frase": "E não é de agora: no",
+          "rotulo": "NÃO É DE AGORA",
+          "sub": "Dois anos seguidos de alta",
+          "tipo": "texto",
+          "titulo": "Cresceu forte em 2025 também"
+        },
+        {
+          "frase": "Os turistas também bateram recorde em",
+          "rotulo": "TURISMO",
+          "sub": "Em 2025",
+          "tipo": "texto",
+          "titulo": "Recorde de turistas"
+        },
+        {
+          "frase": "É uma cidade que recebe gente",
+          "rotulo": "TODO MÊS",
+          "sub": "Novos moradores chegando",
+          "tipo": "texto",
+          "titulo": "Gente do mundo inteiro"
+        },
+        {
+          "frase": "Aqui, muita gente ainda só sonha",
+          "rotulo": "E AQUI?",
+          "sub": "Lá, a cidade não para de receber gente",
+          "tipo": "texto",
+          "titulo": "Aqui, ainda é sonho"
+        },
+        {
+          "frase": "Você moraria em Dubai?",
+          "rotulo": "A PERGUNTA",
+          "sub": "Emirados Árabes",
+          "tipo": "texto",
+          "titulo": "Você moraria em Dubai?"
+        },
+        {
+          "frase": "Comente quero o guia",
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare os Emirados com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você moraria em Dubai?"
+        }
+      ],
+      "ig": [
+        {
+          "numero": "≈ 800/dia",
+          "realce": "800 novos moradores",
+          "rotulo": "DUBAI · MORAR",
+          "sub": "Média de novos moradores de janeiro a novembro de 2026",
+          "tipo": "capa",
+          "titulo": "Em Dubai, chegam cerca de 800 novos moradores por dia"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Fim de 2024",
+              "texto": "4,25 mi",
+              "valor": 4248200
+            },
+            {
+              "nome": "Fim de 2025",
+              "texto": "4,58 mi",
+              "valor": 4580300
+            },
+            {
+              "nome": "Nov/2026",
+              "texto": "4,85 mi",
+              "valor": 4847096
+            }
+          ],
+          "fonte": "Fonte: Gulf News (01/12/2026)",
+          "rotulo": "POPULAÇÃO DE DUBAI",
+          "sub": "Moradores no fim de cada período",
+          "tipo": "barras",
+          "titulo": "A cidade não para de crescer"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "novos moradores no ano",
+              "valor": "266.796"
+            },
+            {
+              "legenda": "desde o fim de 2025",
+              "valor": "+5,8%"
+            },
+            {
+              "legenda": "em agosto, o maior mês",
+              "valor": "45.182"
+            }
+          ],
+          "fonte": "Fonte: Gulf News (01/12/2026)",
+          "rotulo": "SÓ EM 2026",
+          "sub": "Novos moradores de janeiro a novembro de 2026",
+          "tipo": "cartoes",
+          "titulo": "Gente chegando todo mês"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "moradores entre 20 e 59 anos",
+              "valor": "4 em 5"
+            },
+            {
+              "legenda": "novos só em novembro",
+              "valor": "22.522"
+            },
+            {
+              "legenda": "novos moradores em 2025",
+              "valor": "332 mil"
+            }
+          ],
+          "fonte": "Fonte: Gulf News (01/12/2026)",
+          "rotulo": "QUEM MORA LÁ",
+          "sub": "Perfil e ritmo de crescimento de Dubai",
+          "tipo": "cartoes",
+          "titulo": "Uma cidade em idade de trabalhar"
+        },
+        {
+          "fonte": "Fonte: Gulf News (01/12/2026)",
+          "itens": [
+            {
+              "s": "Recorde, alta de 5% sobre 2024",
+              "t": "2025: 19,59 milhões"
+            },
+            {
+              "s": "Maior mês desde fevereiro",
+              "t": "Outubro de 2026: 1,15 milhão"
+            },
+            {
+              "s": "Principais origens dos visitantes em 2025",
+              "t": "Índia, Reino Unido e Arábia Saudita"
+            }
+          ],
+          "rotulo": "TURISMO EM ALTA",
+          "sub": "Visitantes internacionais em Dubai",
+          "tipo": "lista",
+          "titulo": "E os visitantes também"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare os Emirados com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você moraria em Dubai?"
+        }
+      ],
+      "x": [
+        {
+          "numero": "≈ 800/dia",
+          "realce": "800 novos moradores",
+          "rotulo": "DUBAI · MORAR",
+          "sub": "Média de jan a nov de 2026",
+          "tipo": "capa",
+          "titulo": "Em Dubai, chegam cerca de 800 novos moradores por dia"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Fim de 2024",
+              "texto": "4,25 mi",
+              "valor": 4248200
+            },
+            {
+              "nome": "Fim de 2025",
+              "texto": "4,58 mi",
+              "valor": 4580300
+            },
+            {
+              "nome": "Nov/2026",
+              "texto": "4,85 mi",
+              "valor": 4847096
+            }
+          ],
+          "fonte": "Fonte: Gulf News (01/12/2026)",
+          "rotulo": "POPULAÇÃO DE DUBAI",
+          "sub": "Moradores no fim de cada período",
+          "tipo": "barras",
+          "titulo": "A cidade não para de crescer"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "novos moradores",
+              "valor": "266.796"
+            },
+            {
+              "legenda": "desde o fim de 2025",
+              "valor": "+5,8%"
+            },
+            {
+              "legenda": "turistas em 2025 (recorde)",
+              "valor": "19,59 mi"
+            }
+          ],
+          "fonte": "Fonte: Gulf News (01/12/2026)",
+          "rotulo": "SÓ EM 2026",
+          "sub": "Novos moradores de janeiro a novembro",
+          "tipo": "cartoes",
+          "titulo": "Gente chegando todo mês"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare os Emirados com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você moraria em Dubai?"
+        }
+      ]
+    }
+  },
+  {
+    "noticia_id": "us-20261210-manpower-40",
+    "pais": "US",
+    "titulo": "EUA: empresas projetam saldo de contratação de 40% no início de 2027, e a hora média lá vale US$ 38",
+    "legenda_ig": "🇺🇸 Nos Estados Unidos, as empresas querem contratar no começo de 2027.\n\n📊 Saldo de contratação de 40% para janeiro a março, contra média mundial de 31%\n🏅 EUA em 7º lugar entre 42 países (empatados com a Suécia)\n💼 No mundo, finanças e informação lideram a vontade de contratar\n💵 Hora média de trabalho nos EUA: US$ 38,10 (nov/2026), cerca de R$ 213\n🇧🇷 No Brasil, o mínimo é R$ 1.621 por mês: uma hora lá passa de três dias de mínimo aqui\n\n📌 Fonte: ManpowerGroup via Insurance Business (08/12/2026) e BLS (04/12/2026)\n\nVocê aceitaria uma vaga lá?\n\n💬 Comente QUERO O GUIA que eu te mando o link no direct\n🔗 Ou acesse o link na bio\n\nSiga @nivelmais_curioso para mais conteúdo sobre morar fora pelo caminho legal.\n\n#estadosunidos #trabalharnoseua #emprego #morarfora #chegadebrasil",
+    "post_x": "🇺🇸 Nos EUA, as empresas querem contratar no começo de 2027: saldo de 40%, acima da média mundial (31%).\n\nLá, a hora média vale US$ 38,10. Aqui, isso passa de três dias de salário mínimo.\n\nVocê aceitaria uma vaga lá?\n\nSiga para mais 👇",
+    "nota": "Fonte: Insurance Business (pesquisa ManpowerGroup com 38.261 empregadores em 42 países), 08/12/2026; hora média: BLS, nov/2026 (US$ 38,10); dólar PTAX de 02/12/2026 (R$ 5,59); mínimo no Brasil R$ 1.621 ÷ 30 ≈ R$ 54 por dia.",
+    "fonte": "Insurance Business (dados da ManpowerGroup)",
+    "url": "https://www.insurancebusinessmag.com/nz/business-strategy/canadas-hiring-outlook-trails-the-us-and-world-for-q1-2027-report-600517.aspx",
+    "criada": "2026-12-11T05:26:00Z",
+    "visual": {
+      "capa": {
+        "realce": "querem contratar",
+        "rotulo": "EUA · TRABALHO",
+        "selo": "Saldo de contratação: 40%",
+        "titulo": "Nos EUA, as empresas querem contratar em 2027"
+      },
+      "cenas": [
+        {
+          "frase": "Nos Estados Unidos, as empresas querem",
+          "numero": "2027",
+          "realce": "querem contratar",
+          "rotulo": "EUA · TRABALHO",
+          "sub": "começo do ano",
+          "tipo": "capa",
+          "titulo": "Empresas querem contratar"
+        },
+        {
+          "frase": "E o país ficou acima",
+          "rotulo": "O DETALHE",
+          "sub": "Intenção de contratar",
+          "tipo": "texto",
+          "titulo": "Acima da média do mundo"
+        },
+        {
+          "frase": "Numa pesquisa com empregadores de dezenas",
+          "rotulo": "A PESQUISA",
+          "sub": "Empregadores de dezenas de países",
+          "tipo": "texto",
+          "titulo": "Entre os 10 mais dispostos"
+        },
+        {
+          "frase": "Finanças e informação lideram a vontade",
+          "itens": [
+            {
+              "s": "No topo entre os setores",
+              "t": "Finanças e seguros"
+            },
+            {
+              "s": "Empatado no topo",
+              "t": "Informação"
+            }
+          ],
+          "rotulo": "SETORES",
+          "tipo": "lista",
+          "titulo": "Quem mais quer contratar"
+        },
+        {
+          "frase": "E lá, a hora de trabalho",
+          "numero": "US$ 38",
+          "rotulo": "HORA MÉDIA NOS EUA",
+          "sub": "BLS, novembro de 2026",
+          "tipo": "numero",
+          "titulo": "Por hora de trabalho"
+        },
+        {
+          "frase": "Aqui, uma hora dessas vale mais",
+          "numero": "3 dias",
+          "rotulo": "E NO BRASIL?",
+          "sub": "Uma hora lá passa disso",
+          "tipo": "numero",
+          "titulo": "De salário mínimo"
+        },
+        {
+          "frase": "Você aceitaria uma vaga lá?",
+          "rotulo": "A PERGUNTA",
+          "sub": "EUA, 2027",
+          "tipo": "texto",
+          "titulo": "Você aceitaria uma vaga lá?"
+        },
+        {
+          "frase": "Comente quero o guia",
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare os EUA com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você aceitaria uma vaga lá?"
+        }
+      ],
+      "ig": [
+        {
+          "numero": "40%",
+          "realce": "querem contratar",
+          "rotulo": "EUA · TRABALHO",
+          "sub": "Saldo de contratação para jan–mar de 2027 (ManpowerGroup)",
+          "tipo": "capa",
+          "titulo": "Nos EUA, as empresas querem contratar no começo de 2027"
+        },
+        {
+          "barras": [
+            {
+              "nome": "México",
+              "texto": "44%",
+              "valor": 44
+            },
+            {
+              "nome": "EUA",
+              "texto": "40%",
+              "valor": 40
+            },
+            {
+              "nome": "Média mundial",
+              "texto": "31%",
+              "valor": 31
+            },
+            {
+              "nome": "Canadá",
+              "texto": "19%",
+              "valor": 19
+            }
+          ],
+          "fonte": "Fonte: ManpowerGroup via Insurance Business (08/12/2026)",
+          "rotulo": "INTENÇÃO DE CONTRATAR",
+          "sub": "Saldo líquido de contratação, 1º trimestre de 2027",
+          "tipo": "barras",
+          "titulo": "EUA acima da média do mundo"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "empregadores ouvidos",
+              "valor": "38.261"
+            },
+            {
+              "legenda": "países na pesquisa",
+              "valor": "42"
+            },
+            {
+              "legenda": "lugar dos EUA",
+              "valor": "7º"
+            }
+          ],
+          "fonte": "Fonte: ManpowerGroup via Insurance Business (08/12/2026)",
+          "rotulo": "A PESQUISA",
+          "sub": "Pesquisa ManpowerGroup feita de 22/10 a 13/11/2026",
+          "tipo": "cartoes",
+          "titulo": "Quem foi ouvido"
+        },
+        {
+          "fonte": "Fonte: ManpowerGroup via Insurance Business (08/12/2026)",
+          "itens": [
+            {
+              "s": "No topo entre os setores no mundo",
+              "t": "Finanças e seguros: 40%"
+            },
+            {
+              "s": "Empatado no topo entre os setores",
+              "t": "Informação: 40%"
+            },
+            {
+              "s": "Contratam para cobrir habilidades fora da tecnologia",
+              "t": "Falta de qualificação: 33%"
+            },
+            {
+              "s": "Contratam por novas habilidades em tecnologia",
+              "t": "Novas tecnologias: 21%"
+            }
+          ],
+          "rotulo": "ONDE ESTÃO AS VAGAS",
+          "sub": "Setores e motivos citados pelos empregadores no mundo",
+          "tipo": "lista",
+          "titulo": "Quem mais quer contratar"
+        },
+        {
+          "barras": [
+            {
+              "nome": "EUA (1 hora)",
+              "texto": "≈ R$ 213",
+              "valor": 213
+            },
+            {
+              "nome": "Brasil (1 dia de mínimo)",
+              "texto": "≈ R$ 54",
+              "valor": 54
+            }
+          ],
+          "fonte": "Fontes: BLS (04/12/2026) e Banco Central (PTAX 02/12/2026)",
+          "rotulo": "UMA HORA X UM DIA",
+          "sub": "EUA: US$ 38,10 por hora (BLS, nov/2026), dólar a R$ 5,59. Brasil: R$ 1.621 ÷ 30",
+          "tipo": "barras",
+          "titulo": "Hora média lá x dia de mínimo aqui"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare os EUA com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você aceitaria uma vaga lá?"
+        }
+      ],
+      "x": [
+        {
+          "numero": "40%",
+          "realce": "querem contratar",
+          "rotulo": "EUA · TRABALHO",
+          "sub": "Saldo de contratação para jan–mar de 2027",
+          "tipo": "capa",
+          "titulo": "Nos EUA, as empresas querem contratar no começo de 2027"
+        },
+        {
+          "barras": [
+            {
+              "nome": "EUA",
+              "texto": "40%",
+              "valor": 40
+            },
+            {
+              "nome": "Média mundial",
+              "texto": "31%",
+              "valor": 31
+            },
+            {
+              "nome": "Canadá",
+              "texto": "19%",
+              "valor": 19
+            }
+          ],
+          "fonte": "Fonte: ManpowerGroup via Insurance Business",
+          "rotulo": "INTENÇÃO DE CONTRATAR",
+          "sub": "Saldo líquido de contratação, 1º tri/2027",
+          "tipo": "barras",
+          "titulo": "EUA acima da média do mundo"
+        },
+        {
+          "barras": [
+            {
+              "nome": "EUA (1 hora)",
+              "texto": "≈ R$ 213",
+              "valor": 213
+            },
+            {
+              "nome": "Brasil (1 dia)",
+              "texto": "≈ R$ 54",
+              "valor": 54
+            }
+          ],
+          "fonte": "Fontes: BLS e Banco Central",
+          "rotulo": "UMA HORA X UM DIA",
+          "sub": "EUA: US$ 38,10/h, dólar a R$ 5,59. Brasil: R$ 1.621 ÷ 30",
+          "tipo": "barras",
+          "titulo": "Hora média lá x dia de mínimo aqui"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare os EUA com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você aceitaria uma vaga lá?"
+        }
+      ]
+    }
+  },
+  {
+    "noticia_id": "ie-20261207-salarios-37",
+    "pais": "IE",
+    "titulo": "Irlanda: tecnologia paga € 93 mil por ano e salário médio sobe 3,7%; no Brasil, renda média é R$ 3.812",
+    "legenda_ig": "💻 Na Irlanda, tecnologia paga € 93 mil por ano.\n\n💶 Tecnologia: € 93.211 por ano, a área que mais paga\n🏦 Finanças e seguros: € 82.554 por ano\n🏗️ Construção: € 54.434, acima da média do país (€ 54.132)\n📈 Salário médio: € 1.032 por semana, alta de 3,7% em 12 meses\n🇧🇷 No Brasil, a renda média do trabalhador é de R$ 3.812 por mês\n\n📌 Fonte: CSO (Irlanda) via RTÉ, 07/12/2026; IBGE (PNAD Contínua, trimestre até out/2026)\n\nSe fosse lá, em qual área você trabalharia?\n\n💬 Comente QUERO O GUIA que eu te mando o link no direct\n🔗 Ou acesse o link na bio\n\nSiga @nivelmais_curioso para mais conteúdo sobre morar fora pelo caminho legal.\n\n#irlanda #morarnairlanda #salario #morarfora #chegadebrasil",
+    "post_x": "💻 Na Irlanda, tecnologia paga € 93 mil por ano. Finanças e seguros, € 82,5 mil. Até a construção fica acima da média do país.\n\nNo Brasil, a renda média do trabalhador é R$ 3.812 por mês.\n\nEm qual área você trabalharia lá?\n\nSiga para mais 👇",
+    "nota": "Fonte: RTÉ (dados do CSO), 07/12/2026; Brasil: IBGE PNAD Contínua, trimestre até out/2026 (R$ 3.812); euro PTAX de 04/12/2026 (R$ 6,17). Médias irlandesas incluem tempo parcial.",
+    "fonte": "RTÉ (dados do CSO)",
+    "url": "https://www.rte.ie/news/2026/1207/1602014-tech-workers-highest-earners-cso/",
+    "criada": "2026-12-11T05:25:00Z",
+    "visual": {
+      "capa": {
+        "realce": "€ 93 mil por ano",
+        "rotulo": "IRLANDA · SALÁRIOS",
+        "selo": "Média do país: € 1.032 por semana",
+        "titulo": "Na Irlanda, tecnologia paga € 93 mil por ano"
+      },
+      "cenas": [
+        {
+          "frase": "Na Irlanda, tecnologia paga noventa e três",
+          "numero": "€ 93 mil",
+          "realce": "€ 93 mil",
+          "rotulo": "IRLANDA · SALÁRIOS",
+          "sub": "média anual do setor",
+          "tipo": "capa",
+          "titulo": "Tecnologia: € 93 mil por ano"
+        },
+        {
+          "frase": "E não é a única área",
+          "rotulo": "TEM MAIS",
+          "sub": "Outras áreas também pagam bem",
+          "tipo": "texto",
+          "titulo": "Não é só tecnologia"
+        },
+        {
+          "frase": "Finanças e seguros vêm logo atrás.",
+          "rotulo": "FINANÇAS E SEGUROS",
+          "sub": "Segunda área que mais paga",
+          "tipo": "texto",
+          "titulo": "Logo atrás"
+        },
+        {
+          "frase": "Até a construção civil paga acima",
+          "rotulo": "CONSTRUÇÃO",
+          "sub": "Média anual do setor",
+          "tipo": "texto",
+          "titulo": "Acima da média do país"
+        },
+        {
+          "frase": "E o salário médio do país",
+          "rotulo": "O PAÍS INTEIRO",
+          "sub": "Em relação ao ano passado",
+          "tipo": "texto",
+          "titulo": "Salário médio subiu"
+        },
+        {
+          "frase": "Os dados são do órgão oficial",
+          "rotulo": "A FONTE",
+          "sub": "CSO, estatística da Irlanda",
+          "tipo": "texto",
+          "titulo": "Dados oficiais"
+        },
+        {
+          "frase": "Aqui, a renda média do trabalhador",
+          "numero": "R$ 3.812",
+          "rotulo": "E NO BRASIL?",
+          "sub": "IBGE",
+          "tipo": "numero",
+          "titulo": "Renda média por mês"
+        },
+        {
+          "frase": "Se fosse lá, em qual área",
+          "rotulo": "A PERGUNTA",
+          "sub": "Irlanda",
+          "tipo": "texto",
+          "titulo": "Em qual área você trabalharia?"
+        },
+        {
+          "frase": "Comente quero o guia",
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare a Irlanda com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Em qual área você trabalharia lá?"
+        }
+      ],
+      "ig": [
+        {
+          "numero": "€ 93.211",
+          "realce": "€ 93 mil por ano",
+          "rotulo": "IRLANDA · SALÁRIOS",
+          "sub": "Média anual do setor de tecnologia (CSO, 3º tri/2026)",
+          "tipo": "capa",
+          "titulo": "Na Irlanda, tecnologia paga € 93 mil por ano"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Tecnologia",
+              "texto": "€ 93,2 mil",
+              "valor": 93211
+            },
+            {
+              "nome": "Finanças e seguros",
+              "texto": "€ 82,6 mil",
+              "valor": 82554
+            },
+            {
+              "nome": "Construção",
+              "texto": "€ 54,4 mil",
+              "valor": 54434
+            },
+            {
+              "nome": "Média do país",
+              "texto": "€ 54,1 mil",
+              "valor": 54132
+            }
+          ],
+          "fonte": "Fonte: CSO via RTÉ (07/12/2026)",
+          "rotulo": "QUEM PAGA MAIS",
+          "sub": "Em euros por ano, 3º trimestre de 2026",
+          "tipo": "barras",
+          "titulo": "Média anual por área na Irlanda"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "por semana",
+              "valor": "€ 1.032"
+            },
+            {
+              "legenda": "em 12 meses",
+              "valor": "+3,7%"
+            },
+            {
+              "legenda": "por ano",
+              "valor": "€ 54.132"
+            }
+          ],
+          "fonte": "Fonte: CSO via RTÉ (07/12/2026)",
+          "rotulo": "O PAÍS INTEIRO",
+          "sub": "Média de todos os setores da economia irlandesa",
+          "tipo": "cartoes",
+          "titulo": "O salário médio subiu de novo"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Irlanda",
+              "texto": "≈ R$ 27,8 mil",
+              "valor": 27840
+            },
+            {
+              "nome": "Brasil",
+              "texto": "R$ 3.812",
+              "valor": 3812
+            }
+          ],
+          "fonte": "Fontes: CSO, IBGE e Banco Central (04/12/2026)",
+          "rotulo": "IRLANDA X BRASIL",
+          "sub": "Irlanda: € 54.132 por ano ÷ 12, euro a R$ 6,17. Brasil: renda média (IBGE)",
+          "tipo": "barras",
+          "titulo": "Média mensal em reais"
+        },
+        {
+          "fonte": "Fonte: CSO via RTÉ (07/12/2026)",
+          "itens": [
+            {
+              "s": "€ 90.600 por ano",
+              "t": "Comunicação e informação"
+            },
+            {
+              "s": "€ 60.419 por ano",
+              "t": "Indústria"
+            },
+            {
+              "s": "€ 57.394 por ano",
+              "t": "Educação"
+            },
+            {
+              "s": "€ 25.435 por ano, a menor média",
+              "t": "Hotelaria e alimentação"
+            }
+          ],
+          "rotulo": "OUTRAS ÁREAS",
+          "sub": "Em euros por ano (CSO, 3º tri/2026)",
+          "tipo": "lista",
+          "titulo": "Mais médias anuais na Irlanda"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare a Irlanda com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Em qual área você trabalharia lá?"
+        }
+      ],
+      "x": [
+        {
+          "numero": "€ 93.211",
+          "realce": "€ 93 mil por ano",
+          "rotulo": "IRLANDA · SALÁRIOS",
+          "sub": "Média anual do setor (CSO, 3º tri/2026)",
+          "tipo": "capa",
+          "titulo": "Na Irlanda, tecnologia paga € 93 mil por ano"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Tecnologia",
+              "texto": "€ 93,2 mil",
+              "valor": 93211
+            },
+            {
+              "nome": "Finanças",
+              "texto": "€ 82,6 mil",
+              "valor": 82554
+            },
+            {
+              "nome": "Construção",
+              "texto": "€ 54,4 mil",
+              "valor": 54434
+            },
+            {
+              "nome": "Média",
+              "texto": "€ 54,1 mil",
+              "valor": 54132
+            }
+          ],
+          "fonte": "Fonte: CSO via RTÉ (07/12/2026)",
+          "rotulo": "QUEM PAGA MAIS",
+          "sub": "Em euros por ano, 3º trimestre de 2026",
+          "tipo": "barras",
+          "titulo": "Média anual por área"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Irlanda",
+              "texto": "≈ R$ 27,8 mil",
+              "valor": 27840
+            },
+            {
+              "nome": "Brasil",
+              "texto": "R$ 3.812",
+              "valor": 3812
+            }
+          ],
+          "fonte": "Fontes: CSO, IBGE e Banco Central",
+          "rotulo": "IRLANDA X BRASIL",
+          "sub": "Irlanda: média anual ÷ 12, euro a R$ 6,17. Brasil: IBGE",
+          "tipo": "barras",
+          "titulo": "Média mensal em reais"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare a Irlanda com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Em qual área você trabalharia lá?"
+        }
+      ]
+    }
+  },
+  {
     "noticia_id": "br-20261209-endividamento-818",
     "pais": "BR",
     "titulo": "No Brasil, 8 em cada 10 famílias estão devendo; rotativo cobra 446% ao ano, e em Portugal o teto é 18,5%",
