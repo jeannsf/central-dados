@@ -1,5 +1,773 @@
 [
   {
+    "noticia_id": "br-20261209-camara-ir-lci",
+    "pais": "BR",
+    "titulo": "LCI e LCA novas devem pagar 5% de imposto a partir de 2027; nos Emirados, pessoa física não paga IR",
+    "legenda_ig": "💰 Em janeiro, o investimento isento da classe média pode passar a pagar imposto.\n\n📊 IR de 5% na fonte sobre o rendimento de LCI, LCA, CRI, CRA e LIG novas de pessoa física\n🗓️ Títulos emitidos e pagos até 31/12/2026 seguem isentos\n✅ Aprovado na Câmara (09/12) e no Senado (10/12, 47 a 25); volta à Câmara por causa das mudanças\n🇦🇪 Nos Emirados, pessoa física não paga imposto de renda: nem sobre salário, nem sobre juros\n\n📌 Fonte: Brasil em Folhas (09/12/2026), O Liberal (10/12/2026), PwC Tax Summaries e governo dos Emirados (u.ae)\n\nVocê investe em LCI ou LCA?\n\n💬 Comente QUERO O GUIA que eu te mando o link no direct\n🔗 Ou acesse o link na bio\n\nSiga @nivelmais_curioso para mais conteúdo sobre morar fora pelo caminho legal.\n\n#investimentos #lci #lca #emirados #chegadebrasil",
+    "post_x": "💰 Em janeiro, o investimento isento da classe média pode passar a pagar imposto.\n\nLCI e LCA novas: IR de 5% no rendimento. O que foi comprado até 31/12/2026 segue isento. Nos Emirados, pessoa física não paga IR.\n\nVocê investe em LCI ou LCA?\n\nSiga para mais 👇",
+    "nota": "Fonte: Brasil em Folhas, 09/12/2026 (Câmara aprovou por 361 a 122); Senado aprovou com mudanças em 10/12/2026 (47 a 25), via O Liberal e Sou Brasília, e o texto volta à Câmara; isenção preservada para títulos emitidos e integralizados até 31/12/2026. Emirados: PwC Tax Summaries e u.ae (sem imposto de renda de pessoa física).",
+    "fonte": "Brasil em Folhas",
+    "url": "https://brasilemfolhas.com.br/2026/12/camara-aprova-projeto-de-aumento-de-impostos-do-governo/",
+    "criada": "2026-12-12T09:05:00Z",
+    "visual": {
+      "capa": {
+        "realce": "pagar imposto",
+        "rotulo": "BRASIL · INVESTIMENTOS",
+        "selo": "LCI e LCA novas: 5% no rendimento",
+        "titulo": "O investimento isento pode passar a pagar imposto"
+      },
+      "cenas": [
+        {
+          "frase": "Em janeiro, o investimento isento da",
+          "numero": "2027",
+          "realce": "pagar imposto",
+          "rotulo": "BRASIL · INVESTIMENTOS",
+          "sub": "LCI e LCA novas",
+          "tipo": "capa",
+          "titulo": "O isento pode pagar imposto"
+        },
+        {
+          "frase": "E tem um detalhe.",
+          "rotulo": "O DETALHE",
+          "sub": "Vale para títulos novos",
+          "tipo": "texto",
+          "titulo": "E tem um detalhe"
+        },
+        {
+          "frase": "As letras de crédito novas, como",
+          "numero": "5%",
+          "rotulo": "LCI E LCA NOVAS",
+          "sub": "A partir de 2027",
+          "tipo": "numero",
+          "titulo": "Imposto no rendimento"
+        },
+        {
+          "frase": "O que for comprado até o",
+          "rotulo": "O QUE VOCÊ JÁ TEM",
+          "sub": "Até 31/12/2026",
+          "tipo": "texto",
+          "titulo": "Comprado até 2026 segue isento"
+        },
+        {
+          "frase": "O texto já passou nas duas",
+          "rotulo": "VOTAÇÃO",
+          "sub": "Volta para a Câmara",
+          "tipo": "texto",
+          "titulo": "Falta uma última votação"
+        },
+        {
+          "frase": "Nos Emirados Árabes, pessoa física não",
+          "numero": "0%",
+          "rotulo": "EMIRADOS",
+          "sub": "Governo dos Emirados",
+          "tipo": "numero",
+          "titulo": "Imposto de renda de pessoa física"
+        },
+        {
+          "frase": "Nem no salário, nem nos juros",
+          "rotulo": "EMIRADOS",
+          "sub": "Pessoa física não paga IR",
+          "tipo": "texto",
+          "titulo": "Nem salário, nem juros"
+        },
+        {
+          "frase": "Você investe em LCI ou LCA?",
+          "rotulo": "A PERGUNTA",
+          "sub": "Brasil, 2027",
+          "tipo": "texto",
+          "titulo": "Você investe em LCI ou LCA?"
+        },
+        {
+          "frase": "Comente quero o guia",
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare os Emirados com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você investe em LCI ou LCA?"
+        }
+      ],
+      "ig": [
+        {
+          "numero": "5%",
+          "realce": "pagar imposto",
+          "rotulo": "BRASIL · INVESTIMENTOS",
+          "sub": "Imposto previsto sobre o rendimento de LCI e LCA novas a partir de 2027",
+          "tipo": "capa",
+          "titulo": "Em janeiro, o investimento isento pode passar a pagar imposto"
+        },
+        {
+          "fonte": "Fontes: O Liberal e Sou Brasília (10/12/2026)",
+          "itens": [
+            {
+              "s": "Letras de crédito imobiliário e do agronegócio",
+              "t": "LCI e LCA"
+            },
+            {
+              "s": "Certificados de recebíveis imobiliários e do agro",
+              "t": "CRI e CRA"
+            },
+            {
+              "s": "Letra imobiliária garantida",
+              "t": "LIG"
+            }
+          ],
+          "rotulo": "QUEM ENTRA",
+          "sub": "Para pessoa física, títulos emitidos a partir de 2027",
+          "tipo": "lista",
+          "titulo": "Os títulos que perdem a isenção"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "IR na fonte sobre o rendimento",
+              "valor": "5%"
+            },
+            {
+              "legenda": "até quando a compra segue isenta",
+              "valor": "31/12/2026"
+            },
+            {
+              "legenda": "início previsto da cobrança",
+              "valor": "2027"
+            }
+          ],
+          "fonte": "Fontes: O Liberal e Sou Brasília (10/12/2026)",
+          "rotulo": "O QUE JÁ SE SABE",
+          "sub": "Regras do texto aprovado pelo Senado em 10/12/2026",
+          "tipo": "cartoes",
+          "titulo": "Imposto novo só para o que é novo"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "Câmara (09/12)",
+              "valor": "361 a 122"
+            },
+            {
+              "legenda": "Senado (10/12)",
+              "valor": "47 a 25"
+            },
+            {
+              "legenda": "próxima votação",
+              "valor": "Câmara"
+            }
+          ],
+          "fonte": "Fontes: Brasil em Folhas e O Liberal",
+          "rotulo": "VOTAÇÃO",
+          "sub": "Com as mudanças do Senado, o texto volta à Câmara",
+          "tipo": "cartoes",
+          "titulo": "Passou nas duas casas"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Brasil (LCI/LCA novas)",
+              "texto": "5%",
+              "valor": 5
+            },
+            {
+              "nome": "Emirados",
+              "texto": "0%",
+              "valor": 0
+            }
+          ],
+          "fonte": "Fontes: Senado (10/12/2026) e PwC Tax Summaries",
+          "rotulo": "IR SOBRE O RENDIMENTO",
+          "sub": "Imposto de renda de pessoa física sobre juros de LCI e LCA novas",
+          "tipo": "barras",
+          "titulo": "Brasil x Emirados"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare os Emirados com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você investe em LCI ou LCA?"
+        }
+      ],
+      "x": [
+        {
+          "numero": "5%",
+          "realce": "pagar imposto",
+          "rotulo": "BRASIL · INVESTIMENTOS",
+          "sub": "LCI e LCA novas, a partir de 2027",
+          "tipo": "capa",
+          "titulo": "Em janeiro, o investimento isento pode passar a pagar imposto"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "IR no rendimento",
+              "valor": "5%"
+            },
+            {
+              "legenda": "compra até aqui segue isenta",
+              "valor": "31/12/2026"
+            },
+            {
+              "legenda": "próxima votação",
+              "valor": "Câmara"
+            }
+          ],
+          "fonte": "Fontes: O Liberal e Sou Brasília",
+          "rotulo": "O QUE JÁ SE SABE",
+          "sub": "Texto aprovado pelo Senado em 10/12/2026",
+          "tipo": "cartoes",
+          "titulo": "Imposto novo só para o que é novo"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Brasil",
+              "texto": "5%",
+              "valor": 5
+            },
+            {
+              "nome": "Emirados",
+              "texto": "0%",
+              "valor": 0
+            }
+          ],
+          "fonte": "Fontes: Senado e PwC Tax Summaries",
+          "rotulo": "IR SOBRE O RENDIMENTO",
+          "sub": "Pessoa física, juros de LCI e LCA novas",
+          "tipo": "barras",
+          "titulo": "Brasil x Emirados"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare os Emirados com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você investe em LCI ou LCA?"
+        }
+      ]
+    }
+  },
+  {
+    "noticia_id": "br-20261209-cbs-105",
+    "pais": "BR",
+    "titulo": "Em 2027, muda o imposto escondido em cada compra: referência de 26,5%; no Paraguai e na Austrália, 10%",
+    "legenda_ig": "🧾 Em 2027, muda o imposto que vem escondido em cada compra.\n\n🏛️ O novo imposto federal sobre consumo (CBS) terá referência de 10,5% em 2027, no lugar de PIS e Cofins\n🧮 O cálculo do TCU era de 11,3%\n📊 Somada à parte de estados e municípios (IBS), a referência da lei é de 26,5%\n🇵🇾 No Paraguai, o imposto sobre consumo (IVA) é de 10%\n🇦🇺 Na Austrália, a taxa padrão (GST) também é de 10%\n\n📌 Fonte: Agência Senado (09/12/2026); PwC Tax Summaries (Paraguai e Austrália)\n\nVocê sabia quanto paga em cada compra?\n\n💬 Comente QUERO O GUIA que eu te mando o link no direct\n🔗 Ou acesse o link na bio\n\nSiga @nivelmais_curioso para mais conteúdo sobre morar fora pelo caminho legal.\n\n#impostos #custodevida #paraguai #australia #chegadebrasil",
+    "post_x": "🧾 Em 2027, muda o imposto que vem escondido em cada compra.\n\nCBS de 10,5% + parte de estados e municípios: referência de 26,5%. No Paraguai e na Austrália, o imposto sobre consumo é de 10%.\n\nVocê sabia quanto paga em cada compra?\n\nSiga para mais 👇",
+    "nota": "Fonte: Agência Senado, 09/12/2026 (CBS de 10,5% em 2027; TCU 11,3%; 26,5% é o parâmetro da lei para CBS + IBS, com margem de 16 pontos para o IBS); IVA do Paraguai (10%) e GST da Austrália (10%): PwC Tax Summaries. A alíquota final do IBS ainda depende de estados e municípios.",
+    "fonte": "Agência Senado",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+    "criada": "2026-12-12T09:05:00Z",
+    "visual": {
+      "capa": {
+        "realce": "escondido em cada compra",
+        "rotulo": "BRASIL · COMPRAS",
+        "selo": "Referência da lei: 26,5%",
+        "titulo": "Em 2027, muda o imposto escondido em cada compra"
+      },
+      "cenas": [
+        {
+          "frase": "Em 2027, muda o imposto que",
+          "numero": "2027",
+          "realce": "cada compra",
+          "rotulo": "BRASIL · COMPRAS",
+          "sub": "imposto sobre consumo",
+          "tipo": "capa",
+          "titulo": "Muda o imposto de cada compra"
+        },
+        {
+          "frase": "E quem paga a conta é",
+          "rotulo": "NO CAIXA",
+          "sub": "Vem embutido no preço",
+          "tipo": "texto",
+          "titulo": "Quem paga é você, no caixa"
+        },
+        {
+          "frase": "Começa a valer um novo imposto",
+          "rotulo": "O QUE MUDA",
+          "sub": "Federal, sobre o consumo",
+          "tipo": "texto",
+          "titulo": "Um imposto novo no lugar de dois"
+        },
+        {
+          "frase": "Somado à parte de estados e",
+          "numero": "26,5%",
+          "rotulo": "REFERÊNCIA DA LEI",
+          "sub": "Federal + estados e municípios",
+          "tipo": "numero",
+          "titulo": "Imposto total sobre consumo"
+        },
+        {
+          "frase": "Pode ficar entre os mais altos",
+          "rotulo": "NO MUNDO",
+          "sub": "Imposto sobre consumo",
+          "tipo": "texto",
+          "titulo": "Entre os mais altos do mundo"
+        },
+        {
+          "frase": "No Paraguai, o imposto sobre consumo",
+          "numero": "10%",
+          "rotulo": "PARAGUAI",
+          "sub": "Alíquota padrão",
+          "tipo": "numero",
+          "titulo": "Imposto sobre consumo"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Brasil",
+              "texto": "26,5%",
+              "valor": 26.5
+            },
+            {
+              "nome": "Paraguai",
+              "texto": "10%",
+              "valor": 10
+            },
+            {
+              "nome": "Austrália",
+              "texto": "10%",
+              "valor": 10
+            }
+          ],
+          "frase": "Na Austrália, a taxa padrão também",
+          "rotulo": "BRASIL X LÁ FORA",
+          "sub": "Referência no Brasil x padrão lá",
+          "tipo": "barras",
+          "titulo": "Imposto sobre consumo"
+        },
+        {
+          "frase": "Você sabia quanto paga em cada",
+          "rotulo": "A PERGUNTA",
+          "sub": "Brasil, 2027",
+          "tipo": "texto",
+          "titulo": "Você sabia quanto paga em cada compra?"
+        },
+        {
+          "frase": "Comente quero o guia",
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Brasil com 11 países",
+          "tipo": "cta",
+          "titulo": "Você sabia quanto paga em cada compra?"
+        }
+      ],
+      "ig": [
+        {
+          "numero": "26,5%",
+          "realce": "escondido em cada compra",
+          "rotulo": "BRASIL · COMPRAS",
+          "sub": "Referência da lei para o imposto sobre consumo (CBS + IBS)",
+          "tipo": "capa",
+          "titulo": "Em 2027, muda o imposto escondido em cada compra"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "CBS em 2027 (referência)",
+              "valor": "10,5%"
+            },
+            {
+              "legenda": "cálculo do TCU",
+              "valor": "11,3%"
+            },
+            {
+              "legenda": "arrecadação prevista em 2027",
+              "valor": "R$ 636,8 bi"
+            }
+          ],
+          "fonte": "Fonte: Agência Senado (09/12/2026)",
+          "rotulo": "O QUE MUDA EM 2027",
+          "sub": "Aprovado pelo Senado em 09/12/2026",
+          "tipo": "cartoes",
+          "titulo": "O novo imposto federal já tem número"
+        },
+        {
+          "fonte": "Fonte: Agência Senado (09/12/2026)",
+          "itens": [
+            {
+              "s": "A CBS substitui os dois a partir de 2027",
+              "t": "Saem PIS e Cofins"
+            },
+            {
+              "s": "Alíquota de referência aprovada pelo Senado",
+              "t": "CBS: 10,5% em 2027"
+            },
+            {
+              "s": "Margem de 16 pontos dentro da referência de 26,5%",
+              "t": "IBS: estados e municípios"
+            }
+          ],
+          "rotulo": "COMO FICA",
+          "sub": "Mudança no imposto federal sobre consumo",
+          "tipo": "lista",
+          "titulo": "Dois impostos saem, um entra"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Brasil",
+              "texto": "26,5%",
+              "valor": 26.5
+            },
+            {
+              "nome": "Paraguai",
+              "texto": "10%",
+              "valor": 10
+            },
+            {
+              "nome": "Austrália",
+              "texto": "10%",
+              "valor": 10
+            }
+          ],
+          "fonte": "Fontes: Agência Senado e PwC Tax Summaries",
+          "rotulo": "IMPOSTO SOBRE CONSUMO",
+          "sub": "Brasil: referência da lei (CBS + IBS). Lá: alíquota padrão",
+          "tipo": "barras",
+          "titulo": "Brasil x Paraguai x Austrália"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "Paraguai",
+              "valor": "10%"
+            },
+            {
+              "legenda": "Austrália",
+              "valor": "10%"
+            },
+            {
+              "legenda": "Canadá (federal)",
+              "valor": "5%"
+            }
+          ],
+          "fonte": "Fontes: PwC Tax Summaries e guias de IVA 2026",
+          "rotulo": "LÁ FORA",
+          "sub": "Alíquota padrão; no Canadá, só a parte federal",
+          "tipo": "cartoes",
+          "titulo": "Imposto sobre consumo nos países do guia"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Brasil com 11 países",
+          "tipo": "cta",
+          "titulo": "Você sabia quanto paga em cada compra?"
+        }
+      ],
+      "x": [
+        {
+          "numero": "26,5%",
+          "realce": "escondido em cada compra",
+          "rotulo": "BRASIL · COMPRAS",
+          "sub": "Referência da lei (CBS + IBS)",
+          "tipo": "capa",
+          "titulo": "Em 2027, muda o imposto escondido em cada compra"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "CBS em 2027",
+              "valor": "10,5%"
+            },
+            {
+              "legenda": "cálculo do TCU",
+              "valor": "11,3%"
+            },
+            {
+              "legenda": "referência total da lei",
+              "valor": "26,5%"
+            }
+          ],
+          "fonte": "Fonte: Agência Senado (09/12/2026)",
+          "rotulo": "O QUE MUDA EM 2027",
+          "sub": "Aprovado pelo Senado em 09/12/2026",
+          "tipo": "cartoes",
+          "titulo": "O novo imposto federal já tem número"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Brasil",
+              "texto": "26,5%",
+              "valor": 26.5
+            },
+            {
+              "nome": "Paraguai",
+              "texto": "10%",
+              "valor": 10
+            },
+            {
+              "nome": "Austrália",
+              "texto": "10%",
+              "valor": 10
+            }
+          ],
+          "fonte": "Fontes: Agência Senado e PwC Tax Summaries",
+          "rotulo": "IMPOSTO SOBRE CONSUMO",
+          "sub": "Brasil: referência da lei. Lá: alíquota padrão",
+          "tipo": "barras",
+          "titulo": "Brasil x Paraguai x Austrália"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Brasil com 11 países",
+          "tipo": "cta",
+          "titulo": "Você sabia quanto paga em cada compra?"
+        }
+      ]
+    }
+  },
+  {
+    "noticia_id": "br-20261207-focus-532",
+    "pais": "BR",
+    "titulo": "Em 2027, as compras devem pesar mais: inflação prevista sobe para 5,32% e juro segue em 13%",
+    "legenda_ig": "🛒 Em 2027, as compras do mês devem pesar mais no bolso.\n\n📈 Inflação prevista para 2027: 5,32% (era 5,19%), 8ª alta seguida\n🎯 Acima do teto da meta, de 4,5%\n🏦 Juro básico previsto para o fim de 2027: 13% ao ano (hoje, 13,75%)\n🇺🇾 No Uruguai, o juro básico está em 6% ao ano\n📉 Crescimento previsto para 2027 caiu para 0,71%\n\n📌 Fonte: Boletim Focus (Banco Central) via TV Sim Brasil, 07/12/2026; Copom, 09/12/2026; Banco Central do Uruguai, 16/11/2026\n\nVocê já sentiu isso no mercado?\n\n💬 Comente QUERO O GUIA que eu te mando o link no direct\n🔗 Ou acesse o link na bio\n\nSiga @nivelmais_curioso para mais conteúdo sobre morar fora pelo caminho legal.\n\n#inflacao #custodevida #uruguai #morarfora #chegadebrasil",
+    "post_x": "🛒 Em 2027, as compras do mês devem pesar mais no bolso.\n\nA previsão de inflação subiu pela 8ª semana: 5,32%, acima do teto da meta. Juro básico previsto: 13%. No Uruguai, 6%.\n\nVocê já sentiu isso no mercado?\n\nSiga para mais 👇",
+    "nota": "Fonte: Boletim Focus (Banco Central) via TV Sim Brasil, 07/12/2026; Selic 13,75% mantida pelo Copom em 09/12/2026; juro do Uruguai: BCU manteve a TPM em 6% em 16/11/2026 (El Observador).",
+    "fonte": "TV Sim Brasil (dados do Banco Central)",
+    "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/07/boletim-focus-eleva-inflacao-corta-pib-2027-antes-copom",
+    "criada": "2026-12-12T09:05:00Z",
+    "visual": {
+      "capa": {
+        "realce": "pesar mais",
+        "rotulo": "BRASIL · CUSTO DE VIDA",
+        "selo": "Inflação prevista: 5,32% em 2027",
+        "titulo": "Em 2027, as compras do mês devem pesar mais"
+      },
+      "cenas": [
+        {
+          "frase": "Em 2027, as compras do mês",
+          "numero": "2027",
+          "realce": "pesar mais",
+          "rotulo": "BRASIL · CUSTO DE VIDA",
+          "sub": "previsão do mercado",
+          "tipo": "capa",
+          "titulo": "As compras vão pesar mais"
+        },
+        {
+          "frase": "E tem um detalhe.",
+          "rotulo": "O DETALHE",
+          "sub": "A previsão subiu de novo",
+          "tipo": "texto",
+          "titulo": "E tem um detalhe"
+        },
+        {
+          "frase": "Os economistas ouvidos pelo Banco Central",
+          "numero": "5,32%",
+          "rotulo": "INFLAÇÃO EM 2027",
+          "sub": "Boletim Focus",
+          "tipo": "numero",
+          "titulo": "Previsão subiu de novo"
+        },
+        {
+          "frase": "E a projeção já passa do",
+          "rotulo": "TETO DA META",
+          "sub": "Teto de 4,5%",
+          "tipo": "texto",
+          "titulo": "Acima do teto da meta"
+        },
+        {
+          "frase": "Com preço subindo, o juro também",
+          "rotulo": "JUROS",
+          "sub": "Crédito segue caro",
+          "tipo": "texto",
+          "titulo": "O juro não deve cair muito"
+        },
+        {
+          "frase": "A previsão é de juro básico",
+          "numero": "13%",
+          "rotulo": "FIM DE 2027",
+          "sub": "Boletim Focus",
+          "tipo": "numero",
+          "titulo": "Juro básico previsto"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Brasil",
+              "texto": "13,75%",
+              "valor": 13.75
+            },
+            {
+              "nome": "Uruguai",
+              "texto": "6%",
+              "valor": 6
+            }
+          ],
+          "frase": "Hoje, no Uruguai, aqui do lado,",
+          "rotulo": "JURO BÁSICO HOJE",
+          "sub": "Taxa ao ano",
+          "tipo": "barras",
+          "titulo": "Brasil x Uruguai"
+        },
+        {
+          "frase": "Você já sentiu isso no mercado?",
+          "rotulo": "A PERGUNTA",
+          "sub": "Brasil, 2027",
+          "tipo": "texto",
+          "titulo": "Você já sentiu isso no mercado?"
+        },
+        {
+          "frase": "Comente quero o guia",
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Brasil com 11 países",
+          "tipo": "cta",
+          "titulo": "Você já sentiu isso no mercado?"
+        }
+      ],
+      "ig": [
+        {
+          "numero": "5,32%",
+          "realce": "pesar mais",
+          "rotulo": "BRASIL · CUSTO DE VIDA",
+          "sub": "Inflação prevista para 2027 (Boletim Focus, 07/12/2026)",
+          "tipo": "capa",
+          "titulo": "Em 2027, as compras do mês devem pesar mais no bolso"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Teto da meta",
+              "texto": "4,5%",
+              "valor": 4.5
+            },
+            {
+              "nome": "Semana anterior",
+              "texto": "5,19%",
+              "valor": 5.19
+            },
+            {
+              "nome": "Focus de 07/12",
+              "texto": "5,32%",
+              "valor": 5.32
+            }
+          ],
+          "fonte": "Fonte: Boletim Focus via TV Sim Brasil (07/12/2026)",
+          "rotulo": "INFLAÇÃO PREVISTA 2027",
+          "sub": "Projeção do Boletim Focus, 8ª alta seguida, contra o teto da meta",
+          "tipo": "barras",
+          "titulo": "A previsão subiu de novo"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "inflação em 2027",
+              "valor": "5,32%"
+            },
+            {
+              "legenda": "crescimento do PIB em 2027",
+              "valor": "0,71%"
+            },
+            {
+              "legenda": "juro básico no fim de 2027",
+              "valor": "13%"
+            }
+          ],
+          "fonte": "Fonte: Boletim Focus via TV Sim Brasil (07/12/2026)",
+          "rotulo": "O QUE O MERCADO ESPERA",
+          "sub": "Projeções do Boletim Focus de 07/12/2026",
+          "tipo": "cartoes",
+          "titulo": "2027 mais caro e mais lento"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Brasil",
+              "texto": "13,75%",
+              "valor": 13.75
+            },
+            {
+              "nome": "Uruguai",
+              "texto": "6%",
+              "valor": 6
+            }
+          ],
+          "fonte": "Fontes: Copom e Banco Central do Uruguai",
+          "rotulo": "JURO BÁSICO HOJE",
+          "sub": "Taxa básica ao ano: Selic (09/12/2026) e Banco Central do Uruguai (16/11/2026)",
+          "tipo": "barras",
+          "titulo": "Brasil x Uruguai"
+        },
+        {
+          "fonte": "Fontes: Boletim Focus e Copom (dez/2026)",
+          "itens": [
+            {
+              "s": "Inflação prevista de 5,32% em 2027, acima do teto de 4,5%",
+              "t": "Compras do mês"
+            },
+            {
+              "s": "Juro básico de 13,75% hoje e 13% previsto no fim de 2027",
+              "t": "Cartão e crediário"
+            },
+            {
+              "s": "Previsão de crescimento para 2027 caiu para 0,71%",
+              "t": "Emprego e renda"
+            }
+          ],
+          "rotulo": "NO SEU BOLSO",
+          "sub": "Projeções e decisões de dezembro de 2026",
+          "tipo": "lista",
+          "titulo": "Onde isso pesa"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Brasil com 11 países",
+          "tipo": "cta",
+          "titulo": "Você já sentiu isso no mercado?"
+        }
+      ],
+      "x": [
+        {
+          "numero": "5,32%",
+          "realce": "pesar mais",
+          "rotulo": "BRASIL · CUSTO DE VIDA",
+          "sub": "Inflação prevista para 2027 (Focus)",
+          "tipo": "capa",
+          "titulo": "Em 2027, as compras do mês devem pesar mais no bolso"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "inflação em 2027",
+              "valor": "5,32%"
+            },
+            {
+              "legenda": "crescimento do PIB em 2027",
+              "valor": "0,71%"
+            },
+            {
+              "legenda": "juro básico no fim de 2027",
+              "valor": "13%"
+            }
+          ],
+          "fonte": "Fonte: Boletim Focus via TV Sim Brasil",
+          "rotulo": "O QUE O MERCADO ESPERA",
+          "sub": "Projeções do Boletim Focus de 07/12/2026",
+          "tipo": "cartoes",
+          "titulo": "2027 mais caro e mais lento"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Brasil",
+              "texto": "13,75%",
+              "valor": 13.75
+            },
+            {
+              "nome": "Uruguai",
+              "texto": "6%",
+              "valor": 6
+            }
+          ],
+          "fonte": "Fontes: Copom e Banco Central do Uruguai",
+          "rotulo": "JURO BÁSICO HOJE",
+          "sub": "Taxa básica ao ano, dezembro de 2026",
+          "tipo": "barras",
+          "titulo": "Brasil x Uruguai"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Brasil com 11 países",
+          "tipo": "cta",
+          "titulo": "Você já sentiu isso no mercado?"
+        }
+      ]
+    }
+  },
+  {
     "noticia_id": "ae-20261201-dubai-485mi",
     "pais": "AE",
     "titulo": "Dubai ganha cerca de 800 moradores por dia e chega a 4,85 milhões de habitantes em 2026",
