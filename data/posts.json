@@ -1,5 +1,514 @@
 [
   {
+    "noticia_id": "br-20261205-pcc-36-paises",
+    "pais": "BR",
+    "titulo": "A maior facção do Brasil já tem gente em 36 países; Irlanda e Portugal seguem no top 10 da paz",
+    "legenda_ig": "🌍 A maior facção do Brasil já tem gente em 36 países.\n\n📈 Há pouco mais de um ano, eram 28: 8 países novos na lista\n🔎 Levantamento do Ministério Público de São Paulo, ainda parcial\n🤝 Itália, EUA e França já trocaram informações com as autoridades brasileiras\n🕊️ Índice Global da Paz 2026: Irlanda 5ª, Portugal 7º… Brasil 124º\n\n📌 Fonte: MP-SP via Diário do Nordeste/g1 (05/12/2026); Índice Global da Paz 2026\n\nOnde você dormiria mais tranquilo?\n\n💬 Comente QUERO O GUIA que eu te mando o link no direct\n🔗 Ou acesse o link na bio\n\nSiga @nivelmais_curioso para mais conteúdo sobre morar fora pelo caminho legal.\n\n#seguranca #brasil #morarfora #portugal #chegadebrasil",
+    "post_x": "🌍 A maior facção do Brasil já tem gente em 36 países. Eram 28 há pouco mais de um ano.\n\nNo Índice Global da Paz, a Irlanda é 5ª e Portugal, 7º. O Brasil, 124º.\n\nOnde você dormiria mais tranquilo?\n\nSiga para mais 👇",
+    "nota": "Fonte: MP-SP via Diário do Nordeste (g1/GloboNews), 05/12/2026 — levantamento parcial; Índice Global da Paz 2026 (IEP). Sem nomes de promotores ou autoridades.",
+    "fonte": "Diário do Nordeste (dados do MP-SP via g1)",
+    "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/pcc-amplia-presenca-internacional-e-passa-a-ser-identificado-em-36-paises-veja-lista-1.3810070",
+    "criada": "2026-12-13T09:03:00Z",
+    "visual": {
+      "capa": {
+        "realce": "36 países",
+        "rotulo": "BRASIL · SEGURANÇA",
+        "selo": "Eram 28 há pouco mais de um ano",
+        "titulo": "A maior facção do Brasil já está em 36 países"
+      },
+      "cenas": [
+        {
+          "frase": "A maior facção do Brasil já",
+          "numero": "36",
+          "realce": "36 países",
+          "rotulo": "BRASIL · SEGURANÇA",
+          "sub": "países",
+          "tipo": "capa",
+          "titulo": "Já está em 36 países"
+        },
+        {
+          "frase": "E tem um detalhe que pesa",
+          "rotulo": "O DETALHE",
+          "sub": "Brasil, 2026",
+          "tipo": "texto",
+          "titulo": "Pesa mais aqui dentro"
+        },
+        {
+          "frase": "A lista cresceu em pouco mais",
+          "rotulo": "A LISTA CRESCEU",
+          "sub": "Levantamento do MP-SP",
+          "tipo": "texto",
+          "titulo": "Mais países em um ano"
+        },
+        {
+          "frase": "Lá fora, a polícia de vários",
+          "rotulo": "LÁ FORA",
+          "sub": "Cooperação internacional",
+          "tipo": "texto",
+          "titulo": "Polícias trocam informações"
+        },
+        {
+          "frase": "Aqui, as facções disputam território dentro",
+          "rotulo": "E AQUI?",
+          "sub": "Brasil",
+          "tipo": "texto",
+          "titulo": "Disputa dentro das cidades"
+        },
+        {
+          "frase": "Irlanda e Portugal estão entre os",
+          "rotulo": "ÍNDICE GLOBAL DA PAZ",
+          "sub": "Irlanda e Portugal",
+          "tipo": "texto",
+          "titulo": "Top 10 mais pacíficos"
+        },
+        {
+          "frase": "O Brasil está em cento e",
+          "numero": "124º",
+          "rotulo": "E O BRASIL?",
+          "sub": "entre 163 países",
+          "tipo": "numero",
+          "titulo": "Posição no ranking da paz"
+        },
+        {
+          "frase": "Onde você dormiria mais tranquilo?",
+          "rotulo": "A PERGUNTA",
+          "sub": "Brasil x países do guia",
+          "tipo": "texto",
+          "titulo": "Onde você dormiria mais tranquilo?"
+        },
+        {
+          "frase": "Comente quero o guia",
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Brasil com 11 países",
+          "tipo": "cta",
+          "titulo": "Onde você dormiria mais tranquilo?"
+        }
+      ],
+      "ig": [
+        {
+          "numero": "36",
+          "realce": "36 países",
+          "rotulo": "BRASIL · SEGURANÇA",
+          "sub": "Levantamento do MP-SP divulgado em 05/12/2026",
+          "tipo": "capa",
+          "titulo": "A maior facção do Brasil já tem gente em 36 países"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Antes",
+              "texto": "28",
+              "valor": 28
+            },
+            {
+              "nome": "Agora",
+              "texto": "36",
+              "valor": 36
+            }
+          ],
+          "fonte": "Fonte: MP-SP via Diário do Nordeste (05/12/2026)",
+          "rotulo": "A LISTA CRESCEU",
+          "sub": "Levantamento anterior x atual do MP-SP",
+          "tipo": "barras",
+          "titulo": "Países com integrantes da facção"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "na África",
+              "valor": "3"
+            },
+            {
+              "legenda": "na Europa",
+              "valor": "4"
+            },
+            {
+              "legenda": "a Rússia",
+              "valor": "+1"
+            }
+          ],
+          "fonte": "Fonte: MP-SP via Diário do Nordeste (05/12/2026)",
+          "rotulo": "OS NOVOS NA LISTA",
+          "sub": "Países incluídos no novo levantamento",
+          "tipo": "cartoes",
+          "titulo": "Oito países a mais"
+        },
+        {
+          "fonte": "Fonte: MP-SP via Diário do Nordeste (05/12/2026)",
+          "itens": [
+            {
+              "s": "No exterior, repete a organização usada no Brasil",
+              "t": "Divisão de tarefas"
+            },
+            {
+              "s": "Região de passagem da droga rumo à Europa e Àsia",
+              "t": "África como rota"
+            },
+            {
+              "s": "Itália, EUA e França já trocaram informações",
+              "t": "Cooperação internacional"
+            },
+            {
+              "s": "Há investigações em andamento, segundo o MP-SP",
+              "t": "Dado ainda parcial"
+            }
+          ],
+          "rotulo": "O QUE O LEVANTAMENTO DIZ",
+          "sub": "Segundo o Ministério Público de São Paulo",
+          "tipo": "lista",
+          "titulo": "Uma estrutura que se espalha"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Irlanda",
+              "texto": "5º",
+              "valor": 5
+            },
+            {
+              "nome": "Portugal",
+              "texto": "7º",
+              "valor": 7
+            },
+            {
+              "nome": "Brasil",
+              "texto": "124º",
+              "valor": 124
+            }
+          ],
+          "fonte": "Fonte: Índice Global da Paz 2026 (IEP)",
+          "rotulo": "ÍNDICE GLOBAL DA PAZ 2026",
+          "sub": "Entre 163 países. Quanto menor, mais pacífico.",
+          "tipo": "barras",
+          "titulo": "Posição no ranking da paz"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Brasil com 11 países",
+          "tipo": "cta",
+          "titulo": "Onde você dormiria mais tranquilo?"
+        }
+      ],
+      "x": [
+        {
+          "numero": "36",
+          "realce": "36 países",
+          "rotulo": "BRASIL · SEGURANÇA",
+          "sub": "Levantamento do MP-SP de 05/12/2026",
+          "tipo": "capa",
+          "titulo": "A maior facção do Brasil já tem gente em 36 países"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Antes",
+              "texto": "28",
+              "valor": 28
+            },
+            {
+              "nome": "Agora",
+              "texto": "36",
+              "valor": 36
+            }
+          ],
+          "fonte": "Fonte: MP-SP via Diário do Nordeste (05/12/2026)",
+          "rotulo": "A LISTA CRESCEU",
+          "sub": "Levantamento anterior x atual; 8 países novos",
+          "tipo": "barras",
+          "titulo": "Países com integrantes da facção"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Irlanda",
+              "texto": "5º",
+              "valor": 5
+            },
+            {
+              "nome": "Portugal",
+              "texto": "7º",
+              "valor": 7
+            },
+            {
+              "nome": "Brasil",
+              "texto": "124º",
+              "valor": 124
+            }
+          ],
+          "fonte": "Fonte: Índice Global da Paz 2026 (IEP)",
+          "rotulo": "ÍNDICE GLOBAL DA PAZ 2026",
+          "sub": "Entre 163 países. Quanto menor, mais pacífico.",
+          "tipo": "barras",
+          "titulo": "Posição no ranking da paz"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Brasil com 11 países",
+          "tipo": "cta",
+          "titulo": "Onde você dormiria mais tranquilo?"
+        }
+      ]
+    }
+  },
+  {
+    "noticia_id": "ca-20261207-alberta-917",
+    "pais": "CA",
+    "titulo": "Canadá: Alberta chama 917 trabalhadores em oito dias, mais que o dobro da leva anterior",
+    "legenda_ig": "🇨🇦 No Canadá, Alberta chamou 917 trabalhadores em oito dias.\n\n📅 Duas rodadas, em 24/11 e 01/12/2026\n📈 Mais que o dobro dos 374 chamados na leva anterior\n🏥 Áreas prioritárias: saúde, tecnologia, construção, indústria, aviação e agricultura\n🔢 Em 2026, já são pelo menos 15.875 convites\n\n📌 Fonte: CIC News, 07/12/2026\n\nQual dessas áreas é a sua?\n\n💬 Comente QUERO O GUIA que eu te mando o link no direct\n🔗 Ou acesse o link na bio\n\nSiga @nivelmais_curioso para mais conteúdo sobre morar fora pelo caminho legal.\n\n#canada #alberta #trabalhonocanada #morarfora #chegadebrasil",
+    "post_x": "🇨🇦 No Canadá, Alberta chamou 917 trabalhadores em oito dias.\n\nMais que o dobro da leva anterior. Saúde, tecnologia, construção e indústria estão entre as prioridades.\n\nQual dessas áreas é a sua?\n\nSiga para mais 👇",
+    "nota": "Fonte: CIC News, 07/12/2026 (rodadas de 24/11 e 01/12/2026; total de 2026 até 03/12). Leva anterior: CIC News, 21/11/2026 (374).",
+    "fonte": "CIC News",
+    "url": "https://www.cicnews.com/2026/12/alberta-advances-917-workers-on-provincial-immigration-track-1283236.html",
+    "criada": "2026-12-13T09:02:00Z",
+    "visual": {
+      "capa": {
+        "realce": "917 trabalhadores",
+        "rotulo": "CANADÁ · TRABALHO",
+        "selo": "Mais de 15 mil convites em 2026",
+        "titulo": "Alberta chamou 917 trabalhadores em oito dias"
+      },
+      "cenas": [
+        {
+          "frase": "No Canadá, Alberta chamou novecentos e dezessete",
+          "numero": "917",
+          "realce": "917",
+          "rotulo": "CANADÁ · TRABALHO",
+          "sub": "trabalhadores",
+          "tipo": "capa",
+          "titulo": "Alberta chamou 917 em oito dias"
+        },
+        {
+          "frase": "É mais que o dobro da",
+          "rotulo": "O DETALHE",
+          "sub": "E tem um detalhe",
+          "tipo": "texto",
+          "titulo": "Mais que o dobro da leva anterior"
+        },
+        {
+          "frase": "A província diz quais áreas quer:",
+          "itens": [
+            {
+              "s": "Setor prioritário",
+              "t": "Saúde"
+            },
+            {
+              "s": "Setor prioritário",
+              "t": "Tecnologia"
+            },
+            {
+              "s": "Setores prioritários",
+              "t": "Construção e indústria"
+            }
+          ],
+          "rotulo": "ÁREAS PRIORITÁRIAS",
+          "tipo": "lista",
+          "titulo": "Quem Alberta quer"
+        },
+        {
+          "frase": "Aviação e agricultura também estão na",
+          "rotulo": "TEM MAIS",
+          "sub": "Seis setores prioritários",
+          "tipo": "texto",
+          "titulo": "Aviação e agricultura também"
+        },
+        {
+          "frase": "Só em 2026, Alberta já passou",
+          "numero": "15 mil+",
+          "rotulo": "O ANO EM ALBERTA",
+          "sub": "até 03/12",
+          "tipo": "numero",
+          "titulo": "Convites em 2026"
+        },
+        {
+          "frase": "E a província segue chamando gente",
+          "rotulo": "O ANO TODO",
+          "sub": "Alberta, Canadá",
+          "tipo": "texto",
+          "titulo": "Chamadas todo mês"
+        },
+        {
+          "frase": "Aqui, muito profissional dessas áreas ainda",
+          "rotulo": "E AQUI?",
+          "sub": "Lá, a província chama",
+          "tipo": "texto",
+          "titulo": "Currículo e espera"
+        },
+        {
+          "frase": "Qual dessas áreas é a sua?",
+          "rotulo": "A PERGUNTA",
+          "sub": "Alberta, Canadá",
+          "tipo": "texto",
+          "titulo": "Qual dessas áreas é a sua?"
+        },
+        {
+          "frase": "Comente quero o guia",
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Canadá com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Qual dessas áreas é a sua?"
+        }
+      ],
+      "ig": [
+        {
+          "numero": "917",
+          "realce": "917 trabalhadores",
+          "rotulo": "CANADÁ · TRABALHO",
+          "sub": "Rodadas de 24/11 e 01/12/2026",
+          "tipo": "capa",
+          "titulo": "No Canadá, Alberta chamou 917 trabalhadores em oito dias"
+        },
+        {
+          "barras": [
+            {
+              "nome": "6 a 13/11",
+              "texto": "374",
+              "valor": 374
+            },
+            {
+              "nome": "24/11 e 01/12",
+              "texto": "917",
+              "valor": 917
+            }
+          ],
+          "fonte": "Fonte: CIC News (21/11 e 07/12/2026)",
+          "rotulo": "MAIS QUE O DOBRO",
+          "sub": "Trabalhadores chamados por Alberta em cada leva",
+          "tipo": "barras",
+          "titulo": "Leva anterior x leva nova"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "linha geral de oportunidades",
+              "valor": "480"
+            },
+            {
+              "legenda": "setores prioritários",
+              "valor": "437"
+            },
+            {
+              "legenda": "total em oito dias",
+              "valor": "917"
+            }
+          ],
+          "fonte": "Fonte: CIC News (07/12/2026)",
+          "rotulo": "AS DUAS RODADAS",
+          "sub": "Convites por linha do programa de Alberta",
+          "tipo": "cartoes",
+          "titulo": "Para onde foram os 917"
+        },
+        {
+          "fonte": "Fonte: CIC News (07/12/2026)",
+          "itens": [
+            {
+              "s": "Entre os seis setores prioritários de Alberta",
+              "t": "Saúde"
+            },
+            {
+              "s": "Também na lista de prioridade da província",
+              "t": "Tecnologia"
+            },
+            {
+              "s": "Duas frentes com prioridade nas chamadas",
+              "t": "Construção e indústria"
+            },
+            {
+              "s": "Completam os seis setores prioritários",
+              "t": "Aviação e agricultura"
+            }
+          ],
+          "rotulo": "ÁREAS PRIORITÁRIAS",
+          "sub": "Os seis setores prioritários da província",
+          "tipo": "lista",
+          "titulo": "Onde Alberta quer gente"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "convites em 2026",
+              "valor": "15.875+"
+            },
+            {
+              "legenda": "perfis de interessados ativos",
+              "valor": "30.612"
+            },
+            {
+              "legenda": "rodadas entre nov e dez",
+              "valor": "6"
+            }
+          ],
+          "fonte": "Fonte: CIC News (07/12/2026)",
+          "rotulo": "O ANO EM ALBERTA",
+          "sub": "Totais de 2026 até 03/12",
+          "tipo": "cartoes",
+          "titulo": "Chamadas o ano todo"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Canadá com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Qual dessas áreas é a sua?"
+        }
+      ],
+      "x": [
+        {
+          "numero": "917",
+          "realce": "917 trabalhadores",
+          "rotulo": "CANADÁ · TRABALHO",
+          "sub": "Rodadas de 24/11 e 01/12/2026",
+          "tipo": "capa",
+          "titulo": "No Canadá, Alberta chamou 917 trabalhadores em oito dias"
+        },
+        {
+          "barras": [
+            {
+              "nome": "6 a 13/11",
+              "texto": "374",
+              "valor": 374
+            },
+            {
+              "nome": "24/11 e 01/12",
+              "texto": "917",
+              "valor": 917
+            }
+          ],
+          "fonte": "Fonte: CIC News (21/11 e 07/12/2026)",
+          "rotulo": "MAIS QUE O DOBRO",
+          "sub": "Trabalhadores chamados por Alberta em cada leva",
+          "tipo": "barras",
+          "titulo": "Leva anterior x leva nova"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "convites em 2026",
+              "valor": "15.875+"
+            },
+            {
+              "legenda": "perfis de interessados ativos",
+              "valor": "30.612"
+            },
+            {
+              "legenda": "setores prioritários",
+              "valor": "6"
+            }
+          ],
+          "fonte": "Fonte: CIC News (07/12/2026)",
+          "rotulo": "O ANO EM ALBERTA",
+          "sub": "Totais de 2026 até 03/12",
+          "tipo": "cartoes",
+          "titulo": "Chamadas o ano todo"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Canadá com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Qual dessas áreas é a sua?"
+        }
+      ]
+    }
+  },
+  {
     "noticia_id": "br-20261209-camara-ir-lci",
     "pais": "BR",
     "titulo": "LCI e LCA novas devem pagar 5% de imposto a partir de 2027; nos Emirados, pessoa física não paga IR",
