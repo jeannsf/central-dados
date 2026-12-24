@@ -1,5 +1,758 @@
 [
   {
+    "noticia_id": "ar-20261215-inflacao-15",
+    "pais": "AR",
+    "titulo": "Argentina: cesta básica de alimentos cai 0,5% em novembro, e a inflação do mês é a menor de 2026",
+    "legenda_ig": "🇦🇷 Na Argentina, a comida ficou mais barata em novembro.\n\n🛒 Cesta básica de alimentos: -0,5% no mês, a maior queda da série histórica\n📉 Inflação de novembro: 1,5%, a menor de 2026 (outubro: 2,2%)\n📊 Em 12 meses, a alta fica em 31,9%\n🇧🇷 No Brasil, a prévia de dezembro teve alimentos e bebidas subindo 1,34%\n\n📌 Fonte: INDEC via Forbes Argentina (15/12/2026) e IBGE via SBT News (23/12/2026)\n\nVocê sentiu isso no mercado?\n\n💬 Comente QUERO O GUIA que eu te mando o link no direct\n🔗 Ou acesse o link na bio\n\nSiga @nivelmais_curioso para mais conteúdo sobre morar fora pelo caminho legal.\n\n#argentina #custodevida #morarfora #chegadebrasil",
+    "post_x": "🇦🇷 Na Argentina, a comida ficou mais barata em novembro.\n\nA cesta básica de alimentos caiu 0,5%, a maior queda da série. Aqui, a prévia de dezembro teve alimentos subindo 1,34%.\n\nVocê sentiu isso no mercado?\n\nSiga para mais 👇",
+    "nota": "Fonte: INDEC via Forbes Argentina, 15/12/2026 (dados de novembro); Brasil: IPCA-15 do IBGE via SBT News, 23/12/2026.",
+    "fonte": "Forbes Argentina",
+    "url": "https://www.forbesargentina.com/money/la-inflacion-desplomo-15-noviembre-registro-su-menor-nivel-ano-n104645",
+    "criada": "2026-12-24T09:10:00Z",
+    "visual": {
+      "capa": {
+        "realce": "mais barata",
+        "rotulo": "ARGENTINA · CUSTO DE VIDA",
+        "selo": "Cesta de alimentos: -0,5% em novembro",
+        "titulo": "Na Argentina, a comida ficou mais barata"
+      },
+      "cenas": [
+        {
+          "frase": "Na Argentina, a comida ficou mais",
+          "numero": "-0,5%",
+          "realce": "mais barata",
+          "rotulo": "ARGENTINA · CUSTO DE VIDA",
+          "sub": "em novembro",
+          "tipo": "capa",
+          "titulo": "A comida ficou mais barata"
+        },
+        {
+          "frase": "E tem um detalhe que pouca",
+          "rotulo": "O DETALHE",
+          "sub": "Argentina, novembro de 2026",
+          "tipo": "texto",
+          "titulo": "Pouca gente viu"
+        },
+        {
+          "frase": "A cesta básica de alimentos caiu",
+          "numero": "-0,5%",
+          "rotulo": "CESTA DE ALIMENTOS",
+          "sub": "novembro de 2026",
+          "tipo": "numero",
+          "titulo": "Queda no mês"
+        },
+        {
+          "frase": "Foi a maior queda de toda",
+          "rotulo": "RECORDE",
+          "sub": "segundo o INDEC",
+          "tipo": "texto",
+          "titulo": "Maior queda da série"
+        },
+        {
+          "frase": "E a inflação de novembro foi",
+          "numero": "1,5%",
+          "rotulo": "INFLAÇÃO DO MÊS",
+          "sub": "em outubro, 2,2%",
+          "tipo": "numero",
+          "titulo": "A menor de 2026"
+        },
+        {
+          "frase": "Aqui, a prévia de dezembro mostrou",
+          "numero": "+1,34%",
+          "rotulo": "E NO BRASIL?",
+          "sub": "IPCA-15, IBGE",
+          "tipo": "numero",
+          "titulo": "Alimentos na prévia de dezembro"
+        },
+        {
+          "frase": "A ceia ficou mais cara deste",
+          "rotulo": "FIM DE ANO",
+          "sub": "Brasil x Argentina",
+          "tipo": "texto",
+          "titulo": "A ceia ficou mais cara aqui"
+        },
+        {
+          "frase": "Você sentiu isso no mercado?",
+          "rotulo": "A PERGUNTA",
+          "sub": "Conta nos comentários",
+          "tipo": "texto",
+          "titulo": "Você sentiu isso no mercado?"
+        },
+        {
+          "frase": "Comente quero o guia",
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare a Argentina com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você sentiu isso no mercado?"
+        }
+      ],
+      "ig": [
+        {
+          "numero": "-0,5%",
+          "realce": "mais barata",
+          "rotulo": "ARGENTINA · CUSTO DE VIDA",
+          "sub": "Cesta básica de alimentos, a maior queda da série",
+          "tipo": "capa",
+          "titulo": "Na Argentina, a comida ficou mais barata em novembro"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Outubro",
+              "texto": "2,2%",
+              "valor": 2.2
+            },
+            {
+              "nome": "Novembro",
+              "texto": "1,5%",
+              "valor": 1.5
+            }
+          ],
+          "fonte": "Fonte: INDEC via Forbes Argentina (15/12/2026)",
+          "rotulo": "INFLAÇÃO DO MÊS",
+          "sub": "Inflação mensal na Argentina, em %",
+          "tipo": "barras",
+          "titulo": "Novembro teve a menor de 2026"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "cesta básica de alimentos",
+              "valor": "-0,5%"
+            },
+            {
+              "legenda": "cesta básica total",
+              "valor": "+0,4%"
+            },
+            {
+              "legenda": "inflação do mês",
+              "valor": "1,5%"
+            }
+          ],
+          "fonte": "Fonte: INDEC via Forbes Argentina (15/12/2026)",
+          "rotulo": "AS CESTAS DE NOVEMBRO",
+          "sub": "Variação em novembro de 2026, segundo o INDEC",
+          "tipo": "cartoes",
+          "titulo": "O que mudou no bolso"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "Argentina: cesta de alimentos",
+              "valor": "-0,5%"
+            },
+            {
+              "legenda": "Brasil: alimentos e bebidas",
+              "valor": "+1,34%"
+            },
+            {
+              "legenda": "Brasil: prévia da inflação em 2026",
+              "valor": "5,08%"
+            }
+          ],
+          "fonte": "Fonte: INDEC e IBGE (via Forbes Argentina e SBT News)",
+          "rotulo": "E NO BRASIL?",
+          "sub": "Argentina em novembro; Brasil na prévia de dezembro (IPCA-15)",
+          "tipo": "cartoes",
+          "titulo": "Comida: Argentina x Brasil"
+        },
+        {
+          "fonte": "Fonte: INDEC via Forbes Argentina (15/12/2026)",
+          "itens": [
+            {
+              "s": "1,5% em novembro, contra 2,2% em outubro",
+              "t": "Menor inflação mensal do ano"
+            },
+            {
+              "s": "28,3% no ano",
+              "t": "Acumulado de janeiro a novembro"
+            },
+            {
+              "s": "31,9% até novembro",
+              "t": "Inflação em 12 meses"
+            },
+            {
+              "s": "Cesta básica de alimentos caiu 0,5%",
+              "t": "Comida no mês"
+            }
+          ],
+          "rotulo": "O ANO NA ARGENTINA",
+          "sub": "Dados do INDEC divulgados em 15/12/2026",
+          "tipo": "lista",
+          "titulo": "Os números de 2026"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare a Argentina com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você sentiu isso no mercado?"
+        }
+      ],
+      "x": [
+        {
+          "numero": "-0,5%",
+          "realce": "mais barata",
+          "rotulo": "ARGENTINA · CUSTO DE VIDA",
+          "sub": "Cesta básica de alimentos, a maior queda da série",
+          "tipo": "capa",
+          "titulo": "Na Argentina, a comida ficou mais barata em novembro"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "Argentina: cesta de alimentos",
+              "valor": "-0,5%"
+            },
+            {
+              "legenda": "Brasil: alimentos e bebidas",
+              "valor": "+1,34%"
+            },
+            {
+              "legenda": "Argentina: inflação do mês",
+              "valor": "1,5%"
+            }
+          ],
+          "fonte": "Fonte: INDEC e IBGE (via Forbes Argentina e SBT News)",
+          "rotulo": "E NO BRASIL?",
+          "sub": "Argentina em novembro; Brasil na prévia de dezembro (IPCA-15)",
+          "tipo": "cartoes",
+          "titulo": "Comida: Argentina x Brasil"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Outubro",
+              "texto": "2,2%",
+              "valor": 2.2
+            },
+            {
+              "nome": "Novembro",
+              "texto": "1,5%",
+              "valor": 1.5
+            }
+          ],
+          "fonte": "Fonte: INDEC via Forbes Argentina (15/12/2026)",
+          "rotulo": "INFLAÇÃO DO MÊS",
+          "sub": "Inflação mensal na Argentina, em %",
+          "tipo": "barras",
+          "titulo": "Novembro teve a menor de 2026"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare a Argentina com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você sentiu isso no mercado?"
+        }
+      ]
+    }
+  },
+  {
+    "noticia_id": "ca-20261216-recorde-3tri",
+    "pais": "CA",
+    "titulo": "Canadá ganha 127.889 residentes permanentes em três meses, 29% a mais que no trimestre anterior",
+    "legenda_ig": "🇨🇦 O Canadá ganhou quase 130 mil novos moradores fixos em três meses.\n\n📈 Foram 127.889 novos residentes permanentes de julho a setembro de 2026\n🔼 29% a mais que no trimestre anterior e 24,3% a mais que um ano antes\n🏙️ Ontário ficou com 63.375, Colúmbia Britânica com 16.871 e Alberta com 15.551\n🇧🇷 É mais gente do que vive em mais de 94% das cidades brasileiras\n\n📌 Fonte: Statistics Canada (16/12/2026) e IBGE, Censo 2022\n\nVocê iria para qual província?\n\n💬 Comente QUERO O GUIA que eu te mando o link no direct\n🔗 Ou acesse o link na bio\n\nSiga @nivelmais_curioso para mais conteúdo sobre morar fora pelo caminho legal.\n\n#canada #morarnocanada #morarfora #chegadebrasil",
+    "post_x": "🇨🇦 O Canadá ganhou quase 130 mil novos moradores fixos em três meses.\n\nSão 29% a mais que no trimestre anterior. Quase metade foi para Ontário, a província de Toronto.\n\nVocê iria para qual província?\n\nSiga para mais 👇",
+    "nota": "Fonte: Statistics Canada, 16/12/2026 (3º trimestre de 2026); comparação: IBGE, Censo 2022 (319 de 5.570 municípios com mais de 100 mil habitantes).",
+    "fonte": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261216/dq261216a-eng.htm",
+    "criada": "2026-12-24T09:10:00Z",
+    "visual": {
+      "capa": {
+        "realce": "130 mil novos moradores",
+        "rotulo": "CANADÁ · POPULAÇÃO",
+        "selo": "29% a mais que no trimestre anterior",
+        "titulo": "O Canadá ganhou 130 mil novos moradores em 3 meses"
+      },
+      "cenas": [
+        {
+          "frase": "O Canadá ganhou quase cento e",
+          "numero": "127.889",
+          "realce": "130 mil",
+          "rotulo": "CANADÁ · POPULAÇÃO",
+          "sub": "julho a setembro de 2026",
+          "tipo": "capa",
+          "titulo": "130 mil novos moradores em 3 meses"
+        },
+        {
+          "frase": "E esse número diz muito sobre",
+          "rotulo": "O DETALHE",
+          "sub": "Canadá, 2026",
+          "tipo": "texto",
+          "titulo": "O número diz muito"
+        },
+        {
+          "frase": "É vinte e nove por cento",
+          "numero": "+29%",
+          "rotulo": "EM TRÊS MESES",
+          "sub": "Statistics Canada",
+          "tipo": "numero",
+          "titulo": "A mais que no trimestre anterior"
+        },
+        {
+          "frase": "Quase metade foi para Ontário, a",
+          "numero": "63.375",
+          "rotulo": "ONTÁRIO",
+          "sub": "quase metade do total",
+          "tipo": "numero",
+          "titulo": "A província de Toronto"
+        },
+        {
+          "frase": "Colúmbia Britânica e Alberta vêm logo",
+          "itens": [
+            {
+              "s": "16.871 novos moradores",
+              "t": "Colúmbia Britânica"
+            },
+            {
+              "s": "15.551 novos moradores",
+              "t": "Alberta"
+            }
+          ],
+          "rotulo": "LOGO ATRÁS",
+          "tipo": "lista",
+          "titulo": "As outras que mais receberam"
+        },
+        {
+          "frase": "É mais gente do que mora",
+          "rotulo": "E NO BRASIL?",
+          "sub": "IBGE, Censo 2022",
+          "tipo": "texto",
+          "titulo": "Maior que a maioria das cidades daqui"
+        },
+        {
+          "frase": "E o país segue abrindo espaço",
+          "rotulo": "PORTA ABERTA",
+          "sub": "Canadá",
+          "tipo": "texto",
+          "titulo": "Pelo caminho legal"
+        },
+        {
+          "frase": "Você iria para qual província?",
+          "rotulo": "A PERGUNTA",
+          "sub": "Ontário, Colúmbia Britânica ou Alberta",
+          "tipo": "texto",
+          "titulo": "Você iria para qual província?"
+        },
+        {
+          "frase": "Comente quero o guia",
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Canadá com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você iria para qual província?"
+        }
+      ],
+      "ig": [
+        {
+          "numero": "127.889",
+          "realce": "130 mil novos moradores",
+          "rotulo": "CANADÁ · POPULAÇÃO",
+          "sub": "Novos residentes permanentes de julho a setembro de 2026",
+          "tipo": "capa",
+          "titulo": "O Canadá ganhou quase 130 mil novos moradores fixos em três meses"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Abr a jun",
+              "texto": "99.148",
+              "valor": 99148
+            },
+            {
+              "nome": "Jul a set",
+              "texto": "127.889",
+              "valor": 127889
+            }
+          ],
+          "fonte": "Fonte: Statistics Canada (16/12/2026)",
+          "rotulo": "TRIMESTRE A TRIMESTRE",
+          "sub": "Novos residentes permanentes no Canadá em 2026",
+          "tipo": "barras",
+          "titulo": "29% a mais em três meses"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Ontário",
+              "texto": "63.375",
+              "valor": 63375
+            },
+            {
+              "nome": "Colúmbia Britânica",
+              "texto": "16.871",
+              "valor": 16871
+            },
+            {
+              "nome": "Alberta",
+              "texto": "15.551",
+              "valor": 15551
+            }
+          ],
+          "fonte": "Fonte: Statistics Canada (16/12/2026)",
+          "rotulo": "PARA ONDE FORAM",
+          "sub": "Novos residentes permanentes de julho a setembro de 2026",
+          "tipo": "barras",
+          "titulo": "As províncias que mais receberam"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "Ontário",
+              "valor": "+46,6%"
+            },
+            {
+              "legenda": "Colúmbia Britânica",
+              "valor": "+29,6%"
+            },
+            {
+              "legenda": "Alberta",
+              "valor": "+20,0%"
+            }
+          ],
+          "fonte": "Fonte: Statistics Canada (16/12/2026)",
+          "rotulo": "EM UM ANO",
+          "sub": "Alta sobre o mesmo trimestre de 2025",
+          "tipo": "cartoes",
+          "titulo": "Quanto cada uma cresceu"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "chegaram ao Canadá em 3 meses",
+              "valor": "127.889"
+            },
+            {
+              "legenda": "das cidades do Brasil têm menos que isso",
+              "valor": "94%"
+            },
+            {
+              "legenda": "habitantes do Canadá em 01/10/2026",
+              "valor": "41,9 mi"
+            }
+          ],
+          "fonte": "Fonte: Statistics Canada (16/12/2026) e IBGE, Censo 2022",
+          "rotulo": "E NO BRASIL?",
+          "sub": "Só 319 dos 5.570 municípios brasileiros passam de 100 mil habitantes",
+          "tipo": "cartoes",
+          "titulo": "Uma cidade nova a cada trimestre"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Canadá com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você iria para qual província?"
+        }
+      ],
+      "x": [
+        {
+          "numero": "127.889",
+          "realce": "130 mil novos moradores",
+          "rotulo": "CANADÁ · POPULAÇÃO",
+          "sub": "Novos residentes permanentes de julho a setembro de 2026",
+          "tipo": "capa",
+          "titulo": "O Canadá ganhou quase 130 mil novos moradores fixos em três meses"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Ontário",
+              "texto": "63.375",
+              "valor": 63375
+            },
+            {
+              "nome": "Colúmbia Britânica",
+              "texto": "16.871",
+              "valor": 16871
+            },
+            {
+              "nome": "Alberta",
+              "texto": "15.551",
+              "valor": 15551
+            }
+          ],
+          "fonte": "Fonte: Statistics Canada (16/12/2026)",
+          "rotulo": "PARA ONDE FORAM",
+          "sub": "Novos residentes permanentes de julho a setembro de 2026",
+          "tipo": "barras",
+          "titulo": "As províncias que mais receberam"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "sobre o trimestre anterior",
+              "valor": "+29%"
+            },
+            {
+              "legenda": "sobre um ano antes",
+              "valor": "+24,3%"
+            },
+            {
+              "legenda": "de julho a setembro de 2026",
+              "valor": "127.889"
+            }
+          ],
+          "fonte": "Fonte: Statistics Canada (16/12/2026)",
+          "rotulo": "O RITMO",
+          "sub": "Novos residentes permanentes no Canadá",
+          "tipo": "cartoes",
+          "titulo": "Crescendo trimestre a trimestre"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Canadá com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você iria para qual província?"
+        }
+      ]
+    }
+  },
+  {
+    "noticia_id": "pt-20261221-bdp-salarios",
+    "pais": "PT",
+    "titulo": "Portugal: previsão do PIB sobe para 2,4% em 2026, com inflação de 3,1%, contra 5,08% no Brasil",
+    "legenda_ig": "🇵🇹 Portugal termina 2026 crescendo mais do que o previsto.\n\n📈 Banco de Portugal eleva a previsão do PIB para 2,4% em 2026 e 1,9% em 2027\n🛒 Inflação prevista: 3,1% em 2026 e 2,6% em 2027\n💼 Desemprego previsto de 5,7% em 2026\n🇧🇷 No Brasil, a prévia da inflação fechou 2026 em 5,08%\n\n📌 Fonte: Banco de Portugal via Diário de Notícias (21/12/2026) e IBGE via SBT News (23/12/2026)\n\nVocê trocaria?\n\n💬 Comente QUERO O GUIA que eu te mando o link no direct\n🔗 Ou acesse o link na bio\n\nSiga @nivelmais_curioso para mais conteúdo sobre morar fora pelo caminho legal.\n\n#portugal #moraremportugal #custodevida #morarfora #chegadebrasil",
+    "post_x": "🇵🇹 Portugal termina 2026 crescendo mais do que o previsto.\n\nA previsão do PIB subiu para 2,4% e a inflação fica em 3,1%. No Brasil, a prévia fechou o ano em 5,08%.\n\nVocê trocaria?\n\nSiga para mais 👇",
+    "nota": "Fonte: Banco de Portugal (Boletim Económico) via Diário de Notícias, 21/12/2026; salários 2025: Governo de Portugal (+5,6%, inflação 2,3%); Brasil: IPCA-15 via SBT News, 23/12/2026. A alta de 4,7% nos salários citada no resumo não foi confirmada na fonte e ficou de fora.",
+    "fonte": "Diário de Notícias / Banco de Portugal",
+    "url": "https://www.dn.pt/economia/banco-de-portugal-sobe-previses-de-crescimento-desemprego-e-v-contas-pblicas-quase-equilibradas-at-2028",
+    "criada": "2026-12-24T09:10:00Z",
+    "visual": {
+      "capa": {
+        "realce": "crescendo mais",
+        "rotulo": "PORTUGAL · ECONOMIA",
+        "selo": "Previsão do PIB sobe para 2,4%",
+        "titulo": "Portugal termina 2026 crescendo mais que o previsto"
+      },
+      "cenas": [
+        {
+          "frase": "Portugal termina 2026 crescendo mais do",
+          "numero": "2,4%",
+          "realce": "mais que o previsto",
+          "rotulo": "PORTUGAL · ECONOMIA",
+          "sub": "PIB previsto para 2026",
+          "tipo": "capa",
+          "titulo": "Crescendo mais que o previsto"
+        },
+        {
+          "frase": "E quem sente isso é o",
+          "rotulo": "O DETALHE",
+          "sub": "Portugal, 2026",
+          "tipo": "texto",
+          "titulo": "Quem sente é o trabalhador"
+        },
+        {
+          "frase": "O Banco de Portugal subiu a",
+          "numero": "2,4%",
+          "rotulo": "NOVA PREVISÃO",
+          "sub": "antes, 2,3%",
+          "tipo": "numero",
+          "titulo": "Economia em 2026"
+        },
+        {
+          "frase": "E as contas do país devem",
+          "rotulo": "CONTAS NO AZUL",
+          "sub": "0,1% do PIB",
+          "tipo": "texto",
+          "titulo": "Excedente em 2026"
+        },
+        {
+          "frase": "Os preços também sobem bem menos",
+          "numero": "3,1%",
+          "rotulo": "INFLAÇÃO EM PORTUGAL",
+          "sub": "Banco de Portugal",
+          "tipo": "numero",
+          "titulo": "Prevista para 2026"
+        },
+        {
+          "frase": "No Brasil, a prévia da inflação",
+          "numero": "5,08%",
+          "rotulo": "E NO BRASIL?",
+          "sub": "IPCA-15, IBGE",
+          "tipo": "numero",
+          "titulo": "Prévia da inflação em 2026"
+        },
+        {
+          "frase": "Lá, o salário médio vem subindo",
+          "rotulo": "SALÁRIO X PREÇOS",
+          "sub": "Em 2025: salário +5,6%, inflação 2,3%",
+          "tipo": "texto",
+          "titulo": "Salário acima dos preços"
+        },
+        {
+          "frase": "Você trocaria?",
+          "rotulo": "A PERGUNTA",
+          "sub": "Portugal x Brasil",
+          "tipo": "texto",
+          "titulo": "Você trocaria?"
+        },
+        {
+          "frase": "Comente quero o guia",
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare Portugal com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você trocaria?"
+        }
+      ],
+      "ig": [
+        {
+          "numero": "2,4%",
+          "realce": "crescendo mais",
+          "rotulo": "PORTUGAL · ECONOMIA",
+          "sub": "Nova previsão do PIB em 2026, segundo o Banco de Portugal",
+          "tipo": "capa",
+          "titulo": "Portugal termina 2026 crescendo mais do que o previsto"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Portugal",
+              "texto": "3,1%",
+              "valor": 3.1
+            },
+            {
+              "nome": "Brasil",
+              "texto": "5,08%",
+              "valor": 5.08
+            }
+          ],
+          "fonte": "Fonte: Banco de Portugal (21/12/2026) e IBGE, IPCA-15 (23/12/2026)",
+          "rotulo": "INFLAÇÃO EM 2026",
+          "sub": "Inflação de 2026, em %: previsão em Portugal e prévia no Brasil",
+          "tipo": "barras",
+          "titulo": "Os preços sobem menos lá"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "em 2026",
+              "valor": "2,4%"
+            },
+            {
+              "legenda": "em 2027",
+              "valor": "1,9%"
+            },
+            {
+              "legenda": "em 2028",
+              "valor": "1,9%"
+            }
+          ],
+          "fonte": "Fonte: Banco de Portugal via Diário de Notícias (21/12/2026)",
+          "rotulo": "AS PREVISÕES",
+          "sub": "Crescimento do PIB previsto pelo Banco de Portugal",
+          "tipo": "cartoes",
+          "titulo": "Portugal até 2028"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "salário médio mensal",
+              "valor": "€ 1.694"
+            },
+            {
+              "legenda": "alta do salário em 2025",
+              "valor": "+5,6%"
+            },
+            {
+              "legenda": "inflação em 2025",
+              "valor": "2,3%"
+            }
+          ],
+          "fonte": "Fonte: Governo de Portugal (fev/2026)",
+          "rotulo": "SALÁRIO X PREÇOS",
+          "sub": "Remuneração bruta média por trabalhador em Portugal, 2025",
+          "tipo": "cartoes",
+          "titulo": "O salário andou na frente"
+        },
+        {
+          "fonte": "Fonte: Banco de Portugal via Diário de Notícias e Forbes Portugal (21/12/2026)",
+          "itens": [
+            {
+              "s": "PIB de 2,4% em 2026, antes 2,3%",
+              "t": "Economia acima do previsto"
+            },
+            {
+              "s": "Excedente de 0,1% do PIB em 2026",
+              "t": "Contas no azul"
+            },
+            {
+              "s": "5,7% em 2026 e 5,8% em 2027",
+              "t": "Desemprego"
+            },
+            {
+              "s": "3,1% em 2026, 2,6% em 2027 e 2% em 2028",
+              "t": "Inflação em queda"
+            }
+          ],
+          "rotulo": "O QUADRO DE PORTUGAL",
+          "sub": "Boletim Económico de dezembro",
+          "tipo": "lista",
+          "titulo": "O que o Banco de Portugal prevê"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare Portugal com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você trocaria?"
+        }
+      ],
+      "x": [
+        {
+          "numero": "2,4%",
+          "realce": "crescendo mais",
+          "rotulo": "PORTUGAL · ECONOMIA",
+          "sub": "Nova previsão do PIB em 2026, segundo o Banco de Portugal",
+          "tipo": "capa",
+          "titulo": "Portugal termina 2026 crescendo mais do que o previsto"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Portugal",
+              "texto": "3,1%",
+              "valor": 3.1
+            },
+            {
+              "nome": "Brasil",
+              "texto": "5,08%",
+              "valor": 5.08
+            }
+          ],
+          "fonte": "Fonte: Banco de Portugal (21/12/2026) e IBGE, IPCA-15 (23/12/2026)",
+          "rotulo": "INFLAÇÃO EM 2026",
+          "sub": "Inflação de 2026, em %: previsão em Portugal e prévia no Brasil",
+          "tipo": "barras",
+          "titulo": "Os preços sobem menos lá"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "salário médio mensal",
+              "valor": "€ 1.694"
+            },
+            {
+              "legenda": "alta do salário em 2025",
+              "valor": "+5,6%"
+            },
+            {
+              "legenda": "inflação em 2025",
+              "valor": "2,3%"
+            }
+          ],
+          "fonte": "Fonte: Governo de Portugal (fev/2026)",
+          "rotulo": "SALÁRIO X PREÇOS",
+          "sub": "Remuneração bruta média por trabalhador em Portugal, 2025",
+          "tipo": "cartoes",
+          "titulo": "O salário andou na frente"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare Portugal com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você trocaria?"
+        }
+      ]
+    }
+  },
+  {
     "noticia_id": "br-20261205-pcc-36-paises",
     "pais": "BR",
     "titulo": "A maior facção do Brasil já tem gente em 36 países; Irlanda e Portugal seguem no top 10 da paz",
