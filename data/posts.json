@@ -1,5 +1,495 @@
 [
   {
+    "noticia_id": "br-20261217-rj-homicidios-nov",
+    "pais": "BR",
+    "titulo": "No Rio, as mortes violentas subiram quase 15% em novembro; Portugal é 7º no ranking da paz",
+    "legenda_ig": "🚨 No Rio, as mortes violentas subiram quase 15% em novembro.\n\n📈 317 vítimas de mortes violentas no estado em novembro de 2026 (+14,9% sobre nov/2025)\n⚠️ Homicídios dolosos: 250 vítimas, cerca de 21% a mais\n🇵🇹 Portugal é o 7º país mais pacífico do mundo no Índice Global da Paz 2026\n🇳🇿 Nova Zelândia é a 2ª e a Irlanda, a 5ª\n🇧🇷 O Brasil aparece em 124º, entre 163 países\n\n📌 Fonte: ISP-RJ via SBT News (17/12/2026) e Institute for Economics & Peace (GPI 2026)\n\nNa sua cidade, você anda tranquilo à noite?\n\n💬 Comente QUERO O GUIA que eu te mando o link no direct\n🔗 Ou acesse o link na bio\nSiga @nivelmais_curioso para mais conteúdo sobre morar fora pelo caminho legal.\n\n#morarfora #seguranca #portugal #vidanoexterior #chegadebrasil",
+    "post_x": "No Rio, as mortes violentas subiram quase 15% em novembro: 317 vítimas em um mês. 🚨\n\nPortugal é o 7º país mais pacífico do mundo. O Brasil está em 124º de 163.\n\nNa sua cidade, você anda tranquilo à noite?\n\nSiga para mais 👇",
+    "nota": "Fonte: SBT News (dados do ISP-RJ), 17/12/2026; Índice Global da Paz 2026 (IEP)",
+    "fonte": "SBT News (dados do ISP-RJ)",
+    "url": "https://sbtnews.sbt.com.br/noticia/brasil/rj-registra-alta-de-21-nos-homicidios-dolosos-em-novembro",
+    "criada": "2026-12-29T06:20:00Z",
+    "visual": {
+      "capa": {
+        "realce": "subiram quase 15%",
+        "rotulo": "BRASIL · SEGURANÇA",
+        "selo": "317 vítimas em novembro",
+        "titulo": "No Rio, as mortes violentas subiram quase 15%"
+      },
+      "cenas": [
+        {
+          "frase": "No Rio, as mortes violentas subiram",
+          "numero": "+14,9%",
+          "realce": "em alta",
+          "rotulo": "BRASIL · SEGURANÇA",
+          "sub": "novembro de 2026",
+          "tipo": "capa",
+          "titulo": "Mortes violentas em alta"
+        },
+        {
+          "frase": "E isso pesa na rotina",
+          "rotulo": "NO DIA A DIA",
+          "sub": "de quem mora no estado",
+          "tipo": "texto",
+          "titulo": "Pesa na rotina"
+        },
+        {
+          "frase": "Foram mais de trezentas vítimas em",
+          "numero": "317",
+          "rotulo": "RIO · NOVEMBRO",
+          "sub": "ISP-RJ",
+          "tipo": "numero",
+          "titulo": "Vítimas em um mês"
+        },
+        {
+          "frase": "É o medo de voltar tarde,",
+          "itens": [
+            {
+              "s": "à noite",
+              "t": "Voltar tarde"
+            },
+            {
+              "s": "no ponto",
+              "t": "Esperar o ônibus"
+            },
+            {
+              "s": "no trânsito",
+              "t": "Parar no sinal"
+            }
+          ],
+          "rotulo": "O MEDO",
+          "tipo": "lista",
+          "titulo": "Na rotina"
+        },
+        {
+          "frase": "Em Portugal, a realidade é outra.",
+          "rotulo": "PORTUGAL",
+          "sub": "do outro lado do oceano",
+          "tipo": "texto",
+          "titulo": "Outra realidade"
+        },
+        {
+          "frase": "O país está entre os mais",
+          "numero": "7º",
+          "rotulo": "RANKING DA PAZ",
+          "sub": "entre 163 países",
+          "tipo": "numero",
+          "titulo": "Portugal no ranking"
+        },
+        {
+          "frase": "O Brasil aparece no terço final",
+          "numero": "124º",
+          "rotulo": "E O BRASIL?",
+          "sub": "entre 163 países",
+          "tipo": "numero",
+          "titulo": "Brasil no ranking"
+        },
+        {
+          "frase": "Na sua cidade, você anda tranquilo",
+          "rotulo": "A PERGUNTA",
+          "sub": "Conte nos comentários",
+          "tipo": "texto",
+          "titulo": "Você anda tranquilo?"
+        },
+        {
+          "frase": "Comente quero o guia",
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Brasil com 11 países",
+          "tipo": "cta",
+          "titulo": "Na sua cidade, você anda tranquilo à noite?"
+        }
+      ],
+      "ig": [
+        {
+          "numero": "+14,9%",
+          "realce": "subiram quase 15%",
+          "rotulo": "BRASIL · SEGURANÇA",
+          "sub": "mortes violentas no estado em nov/2026 x nov/2025",
+          "tipo": "capa",
+          "titulo": "No Rio, as mortes violentas subiram quase 15% em novembro"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "vítimas de mortes violentas",
+              "valor": "317"
+            },
+            {
+              "legenda": "alta das mortes violentas",
+              "valor": "+14,9%"
+            },
+            {
+              "legenda": "homicídios dolosos (+21%)",
+              "valor": "250"
+            }
+          ],
+          "fonte": "Fonte: ISP-RJ via SBT News (17/12/2026)",
+          "rotulo": "RIO · NOVEMBRO",
+          "sub": "Comparação com novembro de 2025",
+          "tipo": "cartoes",
+          "titulo": "Um mês de números altos"
+        },
+        {
+          "fonte": "Fonte: ISP-RJ via SBT News (17/12/2026)",
+          "itens": [
+            {
+              "s": "Horário vira cálculo de risco em muitas cidades",
+              "t": "Voltar tarde para casa"
+            },
+            {
+              "s": "Ponto vazio à noite assusta quem depende dele",
+              "t": "Esperar o ônibus"
+            },
+            {
+              "s": "Janela fechada e atenção redobrada no trânsito",
+              "t": "Parar no sinal"
+            }
+          ],
+          "rotulo": "NO DIA A DIA",
+          "sub": "317 vítimas em um só mês no estado do Rio",
+          "tipo": "lista",
+          "titulo": "O que muda na rotina"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "Nova Zelândia",
+              "valor": "2º"
+            },
+            {
+              "legenda": "Irlanda",
+              "valor": "5º"
+            },
+            {
+              "legenda": "Portugal",
+              "valor": "7º"
+            }
+          ],
+          "fonte": "Fonte: IEP, Índice Global da Paz 2026",
+          "rotulo": "RANKING GLOBAL DA PAZ",
+          "sub": "Posição entre 163 países (quanto menor, mais pacífico)",
+          "tipo": "cartoes",
+          "titulo": "Onde estão os países do guia"
+        },
+        {
+          "fonte": "Fonte: IEP, Índice Global da Paz 2026",
+          "numero": "124º",
+          "rotulo": "E O BRASIL?",
+          "sub": "entre 163 países; Portugal aparece em 7º",
+          "tipo": "numero",
+          "titulo": "O Brasil no mesmo ranking"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Brasil com 11 países",
+          "tipo": "cta",
+          "titulo": "Na sua cidade, você anda tranquilo à noite?"
+        }
+      ],
+      "x": [
+        {
+          "numero": "317",
+          "realce": "subiram quase 15%",
+          "rotulo": "BRASIL · SEGURANÇA",
+          "sub": "vítimas de mortes violentas no estado em um mês",
+          "tipo": "capa",
+          "titulo": "No Rio, as mortes violentas subiram quase 15% em novembro"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "mortes violentas",
+              "valor": "317"
+            },
+            {
+              "legenda": "alta no mês",
+              "valor": "+14,9%"
+            },
+            {
+              "legenda": "homicídios dolosos",
+              "valor": "+21%"
+            }
+          ],
+          "fonte": "Fonte: ISP-RJ via SBT News (17/12/2026)",
+          "rotulo": "RIO · NOVEMBRO",
+          "sub": "Dados do Instituto de Segurança Pública",
+          "tipo": "cartoes",
+          "titulo": "Novembro de 2026 x 2025"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "Nova Zelândia",
+              "valor": "2º"
+            },
+            {
+              "legenda": "Portugal",
+              "valor": "7º"
+            },
+            {
+              "legenda": "Brasil",
+              "valor": "124º"
+            }
+          ],
+          "fonte": "Fonte: IEP, Índice Global da Paz 2026",
+          "rotulo": "RANKING GLOBAL DA PAZ",
+          "sub": "Posição entre 163 países em 2026",
+          "tipo": "cartoes",
+          "titulo": "Portugal 7º, Brasil 124º"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare o Brasil com 11 países",
+          "tipo": "cta",
+          "titulo": "Na sua cidade, você anda tranquilo à noite?"
+        }
+      ]
+    }
+  },
+  {
+    "noticia_id": "us-20261211-h2b-64716",
+    "pais": "US",
+    "titulo": "Os EUA vão abrir mais de 64 mil vagas extras de trabalho temporário em 2027, e o Brasil está na lista",
+    "legenda_ig": "🇺🇸 Os Estados Unidos vão abrir mais vagas de trabalho temporário em 2027.\n\n🧳 Até 64.716 vagas extras para trabalhadores estrangeiros em funções temporárias fora da agricultura\n🇧🇷 O Brasil está entre os 79 países aceitos\n💵 Lá, o salário mínimo federal é de US$ 7,25 por hora\n🇧🇷 Aqui, a hora do salário mínimo de 2026 é R$ 7,37\n🔁 Número parecido, moeda diferente\n\n📌 Fonte: Federal Register via El Cronista (20/12/2026) e U.S. Department of Labor\n\nVocê trabalharia uma temporada lá fora?\n\n💬 Comente QUERO O GUIA que eu te mando o link no direct\n🔗 Ou acesse o link na bio\nSiga @nivelmais_curioso para mais conteúdo sobre morar fora pelo caminho legal.\n\n#estadosunidos #trabalhonoexterior #morarfora #eua #chegadebrasil",
+    "post_x": "Os EUA vão abrir mais vagas de trabalho temporário em 2027, e o Brasil está na lista. 🇺🇸\n\nSão até 64.716 vagas extras. Lá, a hora no mínimo federal paga US$ 7,25. Aqui, R$ 7,37.\n\nVocê trabalharia uma temporada lá fora?\n\nSiga para mais 👇",
+    "nota": "Fonte: El Cronista (Federal Register), 20/12/2026; U.S. Department of Labor; Agência Brasil",
+    "fonte": "El Cronista, com dados do Federal Register",
+    "url": "https://cronista.com/en/immigration/official-in-the-federal-register-the-government-confirmed-more-than-64000-additional-visas-for-foreign-workers-who-can-qualify",
+    "criada": "2026-12-29T06:20:00Z",
+    "visual": {
+      "capa": {
+        "realce": "mais vagas temporárias",
+        "rotulo": "EUA · TRABALHO",
+        "selo": "Até 64.716 vagas extras",
+        "titulo": "Os EUA vão abrir mais vagas temporárias em 2027"
+      },
+      "cenas": [
+        {
+          "frase": "Os Estados Unidos vão abrir mais",
+          "numero": "2027",
+          "realce": "vagas",
+          "rotulo": "EUA · TRABALHO",
+          "sub": "trabalho temporário",
+          "tipo": "capa",
+          "titulo": "Mais vagas temporárias"
+        },
+        {
+          "frase": "E o Brasil está na lista",
+          "rotulo": "O BRASIL",
+          "sub": "entre os países aceitos",
+          "tipo": "texto",
+          "titulo": "O Brasil está na lista"
+        },
+        {
+          "frase": "São mais de sessenta e quatro",
+          "numero": "64.716",
+          "rotulo": "AS VAGAS",
+          "sub": "para estrangeiros",
+          "tipo": "numero",
+          "titulo": "Vagas extras"
+        },
+        {
+          "frase": "Elas são para funções fora do",
+          "rotulo": "ONDE",
+          "sub": "onde falta mão de obra",
+          "tipo": "texto",
+          "titulo": "Fora do campo"
+        },
+        {
+          "frase": "Lá, uma hora no salário mínimo",
+          "numero": "US$ 7,25",
+          "rotulo": "EUA",
+          "sub": "por hora",
+          "tipo": "numero",
+          "titulo": "Hora no mínimo federal"
+        },
+        {
+          "frase": "Aqui, a hora do salário mínimo",
+          "numero": "R$ 7,37",
+          "rotulo": "BRASIL",
+          "sub": "por hora",
+          "tipo": "numero",
+          "titulo": "Hora no mínimo"
+        },
+        {
+          "frase": "É a mesma hora de trabalho,",
+          "rotulo": "A DIFERENÇA",
+          "sub": "mesma hora de trabalho",
+          "tipo": "texto",
+          "titulo": "Outra moeda"
+        },
+        {
+          "frase": "Você trabalharia uma temporada lá fora?",
+          "rotulo": "A PERGUNTA",
+          "sub": "Conte nos comentários",
+          "tipo": "texto",
+          "titulo": "Uma temporada lá fora?"
+        },
+        {
+          "frase": "Comente quero o guia",
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare os EUA com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você trabalharia uma temporada lá fora?"
+        }
+      ],
+      "ig": [
+        {
+          "numero": "64.716",
+          "realce": "mais vagas",
+          "rotulo": "EUA · TRABALHO",
+          "sub": "vagas extras para trabalhadores estrangeiros",
+          "tipo": "capa",
+          "titulo": "Os EUA vão abrir mais vagas de trabalho temporário em 2027"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "vagas extras no total",
+              "valor": "64.716"
+            },
+            {
+              "legenda": "para quem já trabalhou lá",
+              "valor": "46.716"
+            },
+            {
+              "legenda": "para quem vai pela 1ª vez",
+              "valor": "18.000"
+            }
+          ],
+          "fonte": "Fonte: Federal Register via El Cronista (20/12/2026)",
+          "rotulo": "AS VAGAS EXTRAS",
+          "sub": "Funções temporárias fora da agricultura",
+          "tipo": "cartoes",
+          "titulo": "Como se dividem as vagas"
+        },
+        {
+          "fonte": "Fonte: Federal Register via El Cronista (20/12/2026)",
+          "itens": [
+            {
+              "s": "Entre os 79 países aceitos",
+              "t": "Brasil"
+            },
+            {
+              "s": "Vizinhos também estão na lista",
+              "t": "Argentina, Chile e Uruguai"
+            },
+            {
+              "s": "América do Sul bem representada",
+              "t": "Paraguai, Colômbia e Peru"
+            }
+          ],
+          "rotulo": "O BRASIL NA LISTA",
+          "sub": "79 países ao todo",
+          "tipo": "lista",
+          "titulo": "Quem está entre os países aceitos"
+        },
+        {
+          "barras": [
+            {
+              "nome": "EUA (US$)",
+              "texto": "US$ 7,25",
+              "valor": 7.25
+            },
+            {
+              "nome": "Brasil (R$)",
+              "texto": "R$ 7,37",
+              "valor": 7.37
+            }
+          ],
+          "fonte": "Fontes: U.S. Dept. of Labor; Agência Brasil",
+          "rotulo": "UMA HORA DE TRABALHO",
+          "sub": "Mesmo número, moedas diferentes",
+          "tipo": "barras",
+          "titulo": "Salário mínimo por hora"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "hora no mínimo federal dos EUA",
+              "valor": "US$ 7,25"
+            },
+            {
+              "legenda": "hora no mínimo do Brasil",
+              "valor": "R$ 7,37"
+            },
+            {
+              "legenda": "ano das vagas extras",
+              "valor": "2027"
+            }
+          ],
+          "fonte": "Fontes: U.S. Dept. of Labor; Agência Brasil",
+          "rotulo": "MESMA HORA",
+          "sub": "Mínimo federal dos EUA x mínimo do Brasil em 2026",
+          "tipo": "cartoes",
+          "titulo": "A diferença está na moeda"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare os EUA com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você trabalharia uma temporada lá fora?"
+        }
+      ],
+      "x": [
+        {
+          "numero": "64.716",
+          "realce": "mais vagas",
+          "rotulo": "EUA · TRABALHO",
+          "sub": "vagas extras; o Brasil está na lista",
+          "tipo": "capa",
+          "titulo": "Os EUA vão abrir mais vagas de trabalho temporário em 2027"
+        },
+        {
+          "cartoes": [
+            {
+              "legenda": "vagas extras",
+              "valor": "64.716"
+            },
+            {
+              "legenda": "países aceitos",
+              "valor": "79"
+            },
+            {
+              "legenda": "está na lista",
+              "valor": "Brasil"
+            }
+          ],
+          "fonte": "Fonte: Federal Register via El Cronista (20/12/2026)",
+          "rotulo": "AS VAGAS EXTRAS",
+          "sub": "Funções temporárias fora da agricultura",
+          "tipo": "cartoes",
+          "titulo": "Como se dividem"
+        },
+        {
+          "barras": [
+            {
+              "nome": "EUA (US$)",
+              "texto": "US$ 7,25",
+              "valor": 7.25
+            },
+            {
+              "nome": "Brasil (R$)",
+              "texto": "R$ 7,37",
+              "valor": 7.37
+            }
+          ],
+          "fonte": "Fontes: U.S. Dept. of Labor; Agência Brasil",
+          "rotulo": "UMA HORA DE TRABALHO",
+          "sub": "Mesmo número, moedas diferentes",
+          "tipo": "barras",
+          "titulo": "Salário mínimo por hora"
+        },
+        {
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Compare os EUA com outros 10 países",
+          "tipo": "cta",
+          "titulo": "Você trabalharia uma temporada lá fora?"
+        }
+      ]
+    }
+  },
+  {
     "noticia_id": "br-20261216-subsidios-luz",
     "pais": "BR",
     "titulo": "Conta de luz: R$ 47,8 bilhões em subsídios saem da tarifa de todos os consumidores em 2027",
