@@ -1,5 +1,364 @@
 [
   {
+    "noticia_id": "br-20261222-celulares-sp-603dia",
+    "pais": "BR",
+    "titulo": "SP tem 603 roubos e furtos de celular por dia; Portugal inteiro teve pouco mais de 5 mil roubos na rua em 2024",
+    "legenda_ig": "📱 Em São Paulo, tirar o celular do bolso na rua virou um risco de todo dia.\n\n🚨 183,4 mil roubos e furtos de celular no estado de janeiro a outubro de 2026: 603 por dia\n🏙️ Na capital, 6 em cada 10 roubos têm o celular como alvo\n🇵🇹 Em Portugal inteiro, o roubo na via pública teve pouco mais de 5 mil queixas em 2024\n⚖️ SP tem bem mais gente que Portugal, e lá também há furto em ponto turístico, mas a escala é outra\n\n📌 Fonte: Instituto Sou da Paz / SSP-SP via O Povo e Agência Brasil (22/12/2026); RASI 2024 via DECO PROteste\n\nE você, tira o celular do bolso na rua sem medo?\n\n💬 Comente BR que eu te mando o teste grátis no direct\n🔗 Ou faça o teste na bio\nSiga @nivelmais_curioso para mais conteúdo sobre morar fora pelo caminho legal.\n\n#saopaulo #seguranca #portugal #morarfora #chegadebrasil",
+    "post_x": "Em São Paulo, tirar o celular do bolso na rua virou risco de todo dia. 📱\n\n603 roubos e furtos de celular por dia no estado.\n\nEm Portugal inteiro, o roubo na rua teve pouco mais de 5 mil queixas em 2024.\n\nVocê usa o celular na rua sem medo?\n\nSiga para mais 👇",
+    "nota": "Fonte: Instituto Sou da Paz com dados da SSP-SP, via O Povo/Agência Brasil, 22/12/2026; Portugal: RASI 2024 (roubo na via pública, +5 mil queixas) via DECO PROteste",
+    "fonte": "O Povo / Instituto Sou da Paz",
+    "url": "https://www.opovo.com.br/noticias/brasil/2026/12/22/seis-em-cada-dez-roubos-na-capital-paulista-tem-celulares-como-alvo.html",
+    "criada": "2027-01-02T09:20:00Z",
+    "visual": {
+      "capa": {
+        "realce": "603 celulares",
+        "rotulo": "BRASIL · SEGURANÇA",
+        "selo": "Janeiro a outubro de 2026",
+        "titulo": "Em SP, 603 celulares levados por dia"
+      },
+      "cenas": [
+        {
+          "frase": "Em São Paulo, tirar o",
+          "numero": "603",
+          "realce": "virou risco",
+          "rotulo": "BRASIL · SEGURANÇA",
+          "sub": "roubos e furtos por dia em SP",
+          "tipo": "capa",
+          "titulo": "Celular no bolso virou risco",
+          "vis": "mapa"
+        },
+        {
+          "acao": "pensar",
+          "frase": "E tem um detalhe: são",
+          "humor": "triste",
+          "numero": "603",
+          "obj": "celular",
+          "rotulo": "ESTADO DE SP",
+          "sub": "roubos e furtos, média diária",
+          "tipo": "numero",
+          "titulo": "Celulares levados por dia",
+          "vis": "boneco"
+        },
+        {
+          "frase": "Média de janeiro a outubro",
+          "realce": "2026",
+          "rotulo": "O PERÍODO",
+          "tipo": "texto",
+          "titulo": "De janeiro a outubro de 2026",
+          "vis": "mapa"
+        },
+        {
+          "frase": "Na capital, seis em cada",
+          "numero": "6 em 10",
+          "realce": "celular",
+          "rotulo": "CIDADE DE SÃO PAULO",
+          "sub": "dos roubos na capital",
+          "tipo": "numero",
+          "titulo": "Roubos que miram o celular",
+          "vis": "painel"
+        },
+        {
+          "acao": "andar",
+          "frase": "Tem gente que sai com",
+          "humor": "triste",
+          "obj": "celular",
+          "realce": "celular velho",
+          "rotulo": "NO DIA A DIA",
+          "tipo": "texto",
+          "titulo": "O celular velho para sair",
+          "vis": "boneco"
+        },
+        {
+          "acao": "pensar",
+          "frase": "E o celular bom fica",
+          "humor": "triste",
+          "obj": "cadeado",
+          "realce": "em casa",
+          "rotulo": "GUARDADO",
+          "tipo": "texto",
+          "titulo": "O bom fica em casa",
+          "vis": "boneco"
+        },
+        {
+          "frase": "Agora olha para fora.",
+          "lugar": "PT",
+          "realce": "para fora",
+          "rotulo": "DO OUTRO LADO",
+          "tipo": "texto",
+          "titulo": "Agora olha para fora",
+          "vis": "mapa"
+        },
+        {
+          "barras": [
+            {
+              "nome": "SP (celular)",
+              "texto": "65,9 mil",
+              "valor": 65890
+            },
+            {
+              "nome": "Portugal (rua)",
+              "texto": "+5 mil",
+              "valor": 5000
+            }
+          ],
+          "frase": "Em Portugal inteiro, o roubo",
+          "realce": "Portugal",
+          "rotulo": "COMPARAÇÃO",
+          "sub": "SP: só celular, 10 meses; Portugal: roubo na rua, 2024",
+          "tipo": "barras",
+          "titulo": "Roubos: SP x Portugal",
+          "vis": "painel"
+        },
+        {
+          "acao": "pensar",
+          "frase": "Só de roubo de celular,",
+          "humor": "triste",
+          "numero": "65,9 mil",
+          "obj": "policia",
+          "rotulo": "SÓ EM SP",
+          "sub": "no estado de São Paulo",
+          "tipo": "numero",
+          "titulo": "Roubos de celular em 10 meses",
+          "vis": "boneco"
+        },
+        {
+          "frase": "Calma, São Paulo tem mais",
+          "itens": [
+            {
+              "s": "a população é muito maior que a de Portugal",
+              "t": "SP tem bem mais gente"
+            },
+            {
+              "s": "principalmente em ponto turístico",
+              "t": "Portugal tem furto"
+            },
+            {
+              "s": "a diferença é grande demais",
+              "t": "A escala é outra"
+            }
+          ],
+          "realce": "justa",
+          "rotulo": "CALMA",
+          "sub": "o que pesa dos dois lados",
+          "tipo": "lista",
+          "titulo": "Comparação justa",
+          "vis": "painel"
+        },
+        {
+          "acao": "andar",
+          "familia": true,
+          "frase": "Para quem tem filho, isso",
+          "humor": "feliz",
+          "lugar": "PT",
+          "realce": "sem aperto",
+          "rotulo": "EM FAMÍLIA",
+          "tipo": "texto",
+          "titulo": "Voltar sozinho sem aperto",
+          "vis": "boneco"
+        },
+        {
+          "acao": "pensar",
+          "frase": "E você, tira o celular",
+          "humor": "triste",
+          "obj": "pergunta",
+          "realce": "sem medo",
+          "rotulo": "A PERGUNTA",
+          "tipo": "texto",
+          "titulo": "Celular na rua sem medo?",
+          "vis": "boneco"
+        },
+        {
+          "frase": "Comente BR que eu te",
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Comente BR e receba o teste grátis",
+          "tipo": "cta",
+          "titulo": "Qual país combina com você?",
+          "vis": "mapa"
+        }
+      ]
+    }
+  },
+  {
+    "noticia_id": "uy-20261218-minimo-sulamerica",
+    "pais": "UY",
+    "titulo": "Uruguai começa 2027 com o maior salário mínimo da América do Sul: cerca de R$ 3,6 mil, o dobro do Brasil",
+    "legenda_ig": "🇺🇾 O Uruguai começou 2027 pagando o maior salário mínimo da América do Sul.\n\n💵 Desde 01/01/2027: 26.300 pesos por mês (cerca de R$ 3,6 mil no câmbio de hoje)\n🇧🇷 No Brasil, o mínimo de 2027 é R$ 1.743, menos da metade\n📈 Novo aumento previsto para julho: 27.150 pesos\n🤝 Pelo acordo do Mercosul, brasileiro pode morar e trabalhar lá\n⚠️ Mas o Uruguai é o país mais caro para viver na América do Sul: aluguel e mercado pesam\n\n📌 Fonte: Caras y Caretas / Bloomberg Línea (18/12/2026); Numbeo via Exame\n\nVocê encararia o Uruguai por esse salário?\n\n💬 Comente URUGUAI que eu te mando o teste grátis no direct\n🔗 Ou faça o teste na bio\nSiga @nivelmais_curioso para mais conteúdo sobre morar fora pelo caminho legal.\n\n#uruguai #morarfora #salariominimo #vidanoexterior #chegadebrasil",
+    "post_x": "O Uruguai começou 2027 pagando o maior salário mínimo da América do Sul. 🇺🇾\n\n26.300 pesos, cerca de R$ 3,6 mil. No Brasil: R$ 1.743.\n\nMas é o país mais caro da região para viver.\n\nVocê encararia o Uruguai por esse salário?\n\nSiga para mais 👇",
+    "nota": "Fonte: Caras y Caretas (levantamento Bloomberg Línea), 18/12/2026; câmbio 1 BRL = 7,24 UYU em 02/01/2027; custo de vida: Numbeo via Exame; mínimo BR: Decreto 13.219/2026",
+    "fonte": "Caras y Caretas (levantamento Bloomberg Línea)",
+    "url": "https://www.carasycaretas.com.uy/politica/uruguay-cerrara-2026-el-salario-minimo-mas-alto-sudamerica-n102052/amp",
+    "criada": "2027-01-02T09:20:00Z",
+    "visual": {
+      "capa": {
+        "realce": "maior salário mínimo",
+        "rotulo": "URUGUAI · TRABALHO",
+        "selo": "Mais que o dobro do Brasil",
+        "titulo": "O maior salário mínimo da América do Sul"
+      },
+      "cenas": [
+        {
+          "frase": "O Uruguai começou 2027 pagando",
+          "numero": "1º",
+          "realce": "maior mínimo",
+          "rotulo": "URUGUAI · TRABALHO",
+          "sub": "salário mínimo da região",
+          "tipo": "capa",
+          "titulo": "O maior mínimo da América do Sul",
+          "vis": "mapa"
+        },
+        {
+          "acao": "andar",
+          "frase": "E tem um detalhe: pelo",
+          "humor": "feliz",
+          "obj": "viagem",
+          "realce": "morar e trabalhar",
+          "rotulo": "MERCOSUL",
+          "sub": "pelo acordo do Mercosul",
+          "tipo": "texto",
+          "titulo": "Brasileiro pode morar e trabalhar",
+          "vis": "boneco"
+        },
+        {
+          "frase": "Desde o primeiro dia do",
+          "numero": "26.300 pesos",
+          "rotulo": "MÍNIMO EM 2027",
+          "sub": "por mês, desde janeiro",
+          "tipo": "numero",
+          "titulo": "Salário mínimo no Uruguai",
+          "vis": "mapa"
+        },
+        {
+          "acao": "festa",
+          "frase": "Convertendo, dá cerca de três",
+          "humor": "feliz",
+          "numero": "R$ 3,6 mil",
+          "obj": "dinheiro",
+          "realce": "R$ 3,6 mil",
+          "rotulo": "EM REAIS",
+          "sub": "por mês, no câmbio de hoje",
+          "tipo": "numero",
+          "titulo": "Cerca de R$ 3,6 mil",
+          "vis": "boneco"
+        },
+        {
+          "barras": [
+            {
+              "nome": "Uruguai",
+              "texto": "~R$ 3,6 mil",
+              "valor": 3633
+            },
+            {
+              "nome": "Brasil",
+              "texto": "R$ 1.743",
+              "valor": 1743
+            }
+          ],
+          "frase": "Aqui no Brasil, o mínimo",
+          "realce": "Brasil",
+          "rotulo": "MÍNIMO MENSAL",
+          "sub": "em reais, 2027",
+          "tipo": "barras",
+          "titulo": "Uruguai x Brasil",
+          "vis": "painel"
+        },
+        {
+          "acao": "pensar",
+          "frase": "Ou seja, o piso de",
+          "humor": "feliz",
+          "lugar": "BR",
+          "obj": "grafico",
+          "realce": "o dobro",
+          "rotulo": "A DIFERENÇA",
+          "tipo": "texto",
+          "titulo": "Mais que o dobro do nosso",
+          "vis": "boneco"
+        },
+        {
+          "frase": "E ainda tem um novo",
+          "realce": "julho",
+          "rotulo": "E TEM MAIS",
+          "sub": "segundo reajuste do ano",
+          "tipo": "texto",
+          "titulo": "Novo aumento em julho",
+          "vis": "mapa"
+        },
+        {
+          "acao": "pensar",
+          "frase": "Mas calma, porque nem tudo",
+          "humor": "triste",
+          "obj": "pergunta",
+          "realce": "Nem tudo",
+          "rotulo": "CALMA",
+          "tipo": "texto",
+          "titulo": "Nem tudo é festa",
+          "vis": "boneco"
+        },
+        {
+          "frase": "O Uruguai é o país",
+          "itens": [
+            {
+              "s": "moradia pesa bem mais que no Brasil",
+              "t": "Aluguel alto"
+            },
+            {
+              "s": "comida custa mais no dia a dia",
+              "t": "Supermercado caro"
+            },
+            {
+              "s": "não quer dizer sobrar mais no fim do mês",
+              "t": "Salário maior"
+            }
+          ],
+          "realce": "mais caro",
+          "rotulo": "O LADO DIFÍCIL",
+          "sub": "custo de vida na América do Sul",
+          "tipo": "lista",
+          "titulo": "O país mais caro da região",
+          "vis": "painel"
+        },
+        {
+          "acao": "trabalhar",
+          "frase": "Então ganhar mais não quer",
+          "humor": "triste",
+          "obj": "mercado",
+          "realce": "sobrar mais",
+          "rotulo": "NO FIM DO MÊS",
+          "tipo": "texto",
+          "titulo": "Ganhar mais não é sobrar mais",
+          "vis": "boneco"
+        },
+        {
+          "acao": "andar",
+          "familia": true,
+          "frase": "Para quem pensa em levar",
+          "humor": "feliz",
+          "obj": "casa",
+          "realce": "fechar",
+          "rotulo": "EM FAMÍLIA",
+          "tipo": "texto",
+          "titulo": "A conta precisa fechar",
+          "vis": "boneco"
+        },
+        {
+          "frase": "Você encararia o Uruguai por",
+          "realce": "Uruguai",
+          "rotulo": "A PERGUNTA",
+          "tipo": "texto",
+          "titulo": "Você encararia o Uruguai?",
+          "vis": "mapa"
+        },
+        {
+          "frase": "Comente Uruguai que eu te",
+          "rotulo": "PRÓXIMO PASSO",
+          "sub": "Comente URUGUAI e receba o teste grátis",
+          "tipo": "cta",
+          "titulo": "Qual país combina com você?",
+          "vis": "mapa"
+        }
+      ]
+    }
+  },
+  {
     "noticia_id": "br-20261217-rj-homicidios-nov",
     "pais": "BR",
     "titulo": "No Rio, as mortes violentas subiram quase 15% em novembro; Portugal é 7º no ranking da paz",
